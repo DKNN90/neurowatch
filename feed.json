@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-16T06:53:58Z",
-  "next_update": "2026-11-23",
+  "generated_at": "2026-11-23T07:01:22Z",
+  "next_update": "2026-11-30",
   "about": "A personal tracker of clinical neuropsychology research and UK practice developments, with a dedicated section on motor neurone disease. Each item is a neutral summary of a published study or public document: for research, the design, findings and stated limitations; for policy, what it says, who it affects and when. Every item links to its source.",
   "coverage_note": "Seed edition covering publications up to 26 October 2026, weighted to the preceding three months. Updated every Monday.",
   "ahead_blurb": "Conferences, decision dates, deadlines and expected trial readouts across all three sections.",
@@ -105,14 +105,14 @@
       "name": "Archives of Clinical Neuropsychology",
       "section": "research",
       "url": "https://academic.oup.com/acn/issue",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "jins",
       "name": "Journal of the International Neuropsychological Society",
       "section": "research",
       "url": "https://www.cambridge.org/core/journals/journal-of-the-international-neuropsychological-society",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "jnp",
@@ -147,28 +147,28 @@
       "name": "Alzheimer's Research UK — news",
       "section": "research",
       "url": "https://www.alzheimersresearchuk.org/about-us/latest/news/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "ukri",
       "name": "UKRI — news",
       "section": "research",
       "url": "https://www.ukri.org/news/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "govuk-dhsc",
       "name": "DHSC / GOV.UK",
       "section": "practice",
       "url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "nice",
       "name": "NICE — guidance in development",
       "section": "practice",
       "url": "https://www.nice.org.uk/guidance/inprogress",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "parliament",
@@ -203,7 +203,7 @@
       "name": "Headway — news and campaigns",
       "section": "practice",
       "url": "https://www.headway.org.uk/news-and-campaigns/news/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "mclp",
@@ -348,7 +348,7 @@
           "approx": true
         }
       ],
-      "next": "DHSC says it will publish further interim guidance with case studies. This feed found no published LPS consultation, revised MCA Code of Practice or further DHSC guidance as of 16 November 2026; the DHSC guidance page could not be read this week (last seen updated 22 September 2026).",
+      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 23 November 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026.",
       "bodies": [
         "UK Supreme Court",
         "DHSC",
@@ -386,7 +386,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "amyloid-mabs",
@@ -448,7 +448,7 @@
           "done": true
         }
       ],
-      "next": "No committee date or decision deadline has been set. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access.",
+      "next": "No committee date or decision deadline has been set. As of 23 November 2026 the NICE project pages for lecanemab (ID4043) and donanemab (ID6222) list no new entries, and this feed found no further reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access.",
       "bodies": [
         "NICE",
         "NHS England",
@@ -487,7 +487,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "dementia-diagnosis",
@@ -507,7 +507,8 @@
         "The ADAPT study is evaluating plasma p-tau217 in NHS memory services, focusing on its effect on diagnostic speed, clinical decisions and outcomes rather than accuracy.",
         "The BARBARA platform will link UK health data, cohorts and registries to identify trial participants.",
         "UKRI-backed BRAINIAC hub (Exeter, £20m) to set up ten NHS brain health clinics using biomarkers and digital cognitive tests; first clinics expected in 2029.",
-        "ABN and RCPsych specialists published a UK consensus statement on plasma p-tau217 testing in Alzheimer's diagnosis (Practical Neurology, 30 Oct 2026)."
+        "ABN and RCPsych specialists published a UK consensus statement on plasma p-tau217 testing in Alzheimer's diagnosis (Practical Neurology, 30 Oct 2026).",
+        "NHS England reports the two-thirds (66.7%) dementia diagnosis rate ambition was met in September 2026 data for the first time since March 2020, with 523,081 people holding a diagnosis."
       ],
       "timeline": [
         {
@@ -531,6 +532,11 @@
           "done": true
         },
         {
+          "date": "2026-10-22",
+          "label": "NHS England: dementia diagnosis rate target met (September 2026 data)",
+          "done": true
+        },
+        {
           "date": "2026-10-30",
           "label": "UK consensus statement on plasma p-tau217 testing",
           "done": true
@@ -541,7 +547,7 @@
           "done": true
         }
       ],
-      "next": "Projects report through UKRI's staged funding; no milestone dates published yet.",
+      "next": "Projects report through UKRI's staged funding; no milestone dates published as of 23 November 2026.",
       "bodies": [
         "UKRI",
         "DHSC",
@@ -572,9 +578,19 @@
           "label": "ACNR — UK guidance for Alzheimer's blood biomarker testing",
           "url": "https://acnr.co.uk/new-guidance-published-for-alzheimers-blood-biomarker-testing/",
           "quality": "secondary"
+        },
+        {
+          "label": "Journal of Dementia Care — diagnosis target met (Oct 2026)",
+          "url": "https://journalofdementiacare.co.uk/dementia-diagnosis-target-for-england-met-for-the-first-time-in-over-6-years",
+          "quality": "secondary"
+        },
+        {
+          "label": "healthcare-management.uk — NHS hits dementia diagnosis target (22 Oct 2026)",
+          "url": "https://www.healthcare-management.uk/nhs-hits-dementia-diagnosis-target",
+          "quality": "lower"
         }
       ],
-      "updated": "2026-11-09"
+      "updated": "2026-11-23"
     },
     {
       "id": "abi-plan",
@@ -593,7 +609,7 @@
         "The government pledged an action plan for 2025, then in December 2025 committed to publication by the end of June 2026.",
         "Headway reported on 1 July 2026 that the deadline had passed with no update on timing.",
         "A DHSC contract notice (11 May 2026) records a contract with UKABIF to provide expertise to strengthen and speed up development of the plan.",
-        "This feed found no publication as of 16 November 2026."
+        "This feed found no publication as of 23 November 2026."
       ],
       "timeline": [
         {
@@ -612,7 +628,7 @@
           "done": true
         }
       ],
-      "next": "No date announced.",
+      "next": "No date announced as of 23 November 2026.",
       "bodies": [
         "DHSC"
       ],
@@ -633,7 +649,7 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "assisted-dying",
@@ -670,13 +686,13 @@
           "done": true
         },
         {
-          "date": "2026-03",
-          "label": "Scottish bill defeated at final vote",
+          "date": "2026",
+          "label": "Bill falls at end of the 2024–26 session",
           "done": true
         },
         {
-          "date": "2026",
-          "label": "Bill falls at end of the 2024–26 session",
+          "date": "2026-03",
+          "label": "Scottish bill defeated at final vote",
           "done": true
         },
         {
@@ -685,7 +701,7 @@
           "done": true
         }
       ],
-      "next": "Coverage of the vote reports the issue is unlikely to return before a general election; any further attempt would need a new private member's bill.",
+      "next": "Coverage of the vote reports the issue is unlikely to return before a general election; any further attempt would need a new private member's bill. This feed found no new bill or parliamentary stage for England and Wales as of 23 November 2026.",
       "bodies": [
         "House of Commons",
         "House of Lords"
@@ -707,7 +723,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-11-23"
     },
     {
       "id": "tofersen",
@@ -720,12 +736,13 @@
       "name": "Tofersen (SOD1-ALS)",
       "short": "Tofersen",
       "stage": "approved",
-      "stage_label": "Licensed (MHRA 2025) — NICE decision expected 2027",
+      "stage_label": "Licensed (MHRA 2025) — NICE draft: not recommended (Nov 2026)",
       "summary": "Intrathecal antisense oligonucleotide that lowers SOD1 protein, for ALS caused by SOD1 variants (about 2% of people with MND).",
       "points": [
         "MHRA approved tofersen on 22 July 2025 via the International Recognition Procedure.",
         "NHS access is currently through Biogen's free early access programme; the MND Association reports earlier local refusals over administration capacity have largely eased.",
-        "NICE is appraising it through the Highly Specialised Technologies route (ID3767)."
+        "NICE is appraising it through the Highly Specialised Technologies route (ID3767).",
+        "After committee meeting 1 (22 October 2026), NICE reached a preliminary decision not to recommend tofersen and asked Biogen for further analyses reflecting the SOD1 population and for more certainty on value for money (My Name'5 Doddie Foundation, 19 November 2026)."
       ],
       "timeline": [
         {
@@ -759,13 +776,18 @@
           "done": true
         },
         {
+          "date": "2026-11-19",
+          "label": "Preliminary decision reported: not recommended; Biogen asked for further analyses",
+          "done": true
+        },
+        {
           "date": "2027-03-17",
           "label": "NICE expected publication date",
           "done": false,
           "approx": true
         }
       ],
-      "next": "The MND Association expects no final decision from the first committee meeting; NICE lists 17 March 2027 as the expected publication date.",
+      "next": "Biogen has been asked for further analyses. Consultation dates and the next committee date were not found as of 23 November 2026; NICE's project page still lists 17 March 2027 as the expected publication date.",
       "bodies": [
         "Biogen",
         "MHRA",
@@ -796,9 +818,14 @@
           "label": "European Commission — Qalsody authorisation decision (29 May 2024)",
           "url": "https://ec.europa.eu/health/documents/community-register/2024/20240529162142/dec_162142_en.pdf",
           "quality": "official"
+        },
+        {
+          "label": "My Name'5 Doddie Foundation — NICE initial appraisal decision (19 Nov 2026)",
+          "url": "https://www.myname5doddie.co.uk/news-and-stories/tofersen-update-nice-initial-appraisal-decision/",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-11-23"
     },
     {
       "id": "ulefnersen",
@@ -830,7 +857,7 @@
           "approx": true
         }
       ],
-      "next": "Detailed results and regulatory submissions; no submission dates given.",
+      "next": "Detailed results and regulatory submissions; no submission or filing acceptance announced by Ionis or Otsuka as of 23 November 2026.",
       "bodies": [
         "Ionis",
         "Otsuka",
@@ -848,7 +875,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-10-26"
+      "updated": "2026-11-23"
     },
     {
       "id": "experts-als",
@@ -887,7 +914,7 @@
           "approx": true
         }
       ],
-      "next": "Salbutamol and doxycycline continue to interim analysis; CervoMed said on 9 November 2026 that it expects first neflamapimod dosing in Q1 2027.",
+      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (checked 23 November 2026). CervoMed expects first neflamapimod dosing in Q1 2027.",
       "bodies": [
         "UK MND Research Institute",
         "NIHR",
@@ -925,7 +952,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "mnd-smart",
@@ -973,7 +1000,7 @@
           "approx": true
         }
       ],
-      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026).",
+      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). The trial-drugs page lists only tacrolimus as currently tested (checked 23 November 2026).",
       "bodies": [
         "University of Edinburgh",
         "MND Association"
@@ -998,9 +1025,14 @@
           "label": "MND-SMART: launch at the Rob Burrow Centre for MND (28 Aug 2026)",
           "url": "https://mnd-smart.org/news/mnd-smart-launches-rob-burrow-centre-for-motor-neurone-disease",
           "quality": "secondary"
+        },
+        {
+          "label": "MND-SMART — trial drugs",
+          "url": "https://www.mnd-smart.org/about/trial-drugs",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "combat-als",
@@ -1037,7 +1069,7 @@
           "approx": true
         }
       ],
-      "next": "Topline results expected by the end of 2026. No readout found as of 16 November 2026; MediciNova's third-quarter Form 10-Q (signed 12 November 2026) reports no COMBAT-ALS results.",
+      "next": "Topline results expected by the end of 2026. No readout found as of 23 November 2026: MediciNova's investor news page lists no release after 12 October 2026.",
       "bodies": [
         "MediciNova"
       ],
@@ -1061,9 +1093,14 @@
           "label": "MediciNova Form 10-Q, Q3 2026 (signed 12 Nov 2026)",
           "url": "https://www.sec.gov/Archives/edgar/data/0001226616/000119312526458562/mnov-20260930.htm",
           "quality": "official"
+        },
+        {
+          "label": "MediciNova — last patient last visit, double-blind period",
+          "url": "https://investors.medicinova.com/news-releases/news-release-details/medicinova-announces-completion-last-patient-last-visit-double",
+          "quality": "company"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "ap-101",
@@ -1079,7 +1116,8 @@
       "summary": "Intravenous human antibody against misfolded SOD1, being developed for sporadic and SOD1 ALS.",
       "points": [
         "Phase 2 (n = 73) met its safety and tolerability endpoint; efficacy signals reported so far are post hoc.",
-        "Planned phase 3: about 300 participants, 2:1 randomisation, 12 months, joint ALSFRS-R and survival analysis."
+        "Planned phase 3: about 300 participants, 2:1 randomisation, 12 months, joint ALSFRS-R and survival analysis.",
+        "The NEALS abstract (Genge et al.) describes about 350 sporadic and 100 SOD1-ALS participants in parallel cohorts, 2:1 to AP-101 2,500 mg IV every 3 weeks or placebo; the company release said about 300 in total (NeurologyLive, 3 November 2026)."
       ],
       "timeline": [
         {
@@ -1094,7 +1132,7 @@
           "approx": true
         }
       ],
-      "next": "Phase 3 start in 2027. No further data from the NEALS presentation were found as of 2 November 2026.",
+      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. No further news found as of 23 November 2026.",
       "bodies": [
         "AL-S Pharma"
       ],
@@ -1103,9 +1141,14 @@
           "label": "AL-S Pharma press release via BioSpace (26 Oct 2026)",
           "url": "https://www.biospace.com/press-releases/al-s-pharma-reports-new-ap-101-phase-2-weight-data-and-outlines-phase-3-clinical-trial-in-als-at-2026-neals-annual-meeting",
           "quality": "company"
+        },
+        {
+          "label": "NeurologyLive — AP-101 phase 3 design (3 Nov 2026)",
+          "url": "https://www.neurologylive.com/view/al-s-pharma-details-planned-phase-3-trial-design-ap-101-als",
+          "quality": "lower"
         }
       ],
-      "updated": "2026-11-02"
+      "updated": "2026-11-23"
     },
     {
       "id": "primec",
@@ -1155,7 +1198,7 @@
           "approx": true
         }
       ],
-      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given, and the company says timing may be delayed and depends partly on grant funding.",
+      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given. No new PrimeC announcement found between 16 and 23 November 2026.",
       "bodies": [
         "NeuroSense"
       ],
@@ -1181,7 +1224,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "trcn-1023",
@@ -1199,7 +1242,8 @@
         "Trace Neuroscience received approval for a small first-in-human trial in the UK and the Netherlands.",
         "The MND Association noted the UK arm was still in set-up and safety is unproven.",
         "King's College London reported on 11 November 2026 that TRCN-1023 is in the phase 1/2 FUNCTION ALS trial in the UK, Europe and China, with the first UK participants dosed in October 2026 (UCL a site).",
-        "A Nature paper (Keuss et al., November 2026) reported that correcting UNC13A mis-splicing restored synaptic signalling in human neurons with TDP-43 loss."
+        "A Nature paper (Keuss et al., November 2026) reported that correcting UNC13A mis-splicing restored synaptic signalling in human neurons with TDP-43 loss.",
+        "FUNCTION ALS (NCT07674667): placebo-controlled phase 1/2, about 30 participants, intrathecal dosing, 24-week initial period; UK sites at UCLH and Sheffield, with sites also listed in Germany and the Netherlands; start 20 August 2026, estimated completion September 2027."
       ],
       "timeline": [
         {
@@ -1215,7 +1259,7 @@
           "approx": true
         }
       ],
-      "next": "Further enrolment; no results date announced.",
+      "next": "Further enrolment; no results date announced (no new announcement found as of 23 November 2026).",
       "bodies": [
         "Trace Neuroscience"
       ],
@@ -1234,9 +1278,19 @@
           "label": "King's College London press release via EurekAlert (11 Nov 2026)",
           "url": "https://www.eurekalert.org/news-releases/1150803",
           "quality": "secondary"
+        },
+        {
+          "label": "MND Foundation — TRCN-1023 FUNCTION ALS trial (17 Sep 2026)",
+          "url": "https://www.mndfoundation.org.uk/news/trcn-1023-function-als-clinical-trial",
+          "quality": "secondary"
+        },
+        {
+          "label": "patient.info — NCT07674667 trial listing",
+          "url": "https://patient.info/research/trials/amyotrophic-lateral-sclerosis-nct07674667",
+          "quality": "lower"
         }
       ],
-      "updated": "2026-11-16"
+      "updated": "2026-11-23"
     },
     {
       "id": "pridopidine",
@@ -1277,7 +1331,7 @@
           "approx": true
         }
       ],
-      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028.",
+      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 23 November 2026.",
       "bodies": [
         "Prilenia",
         "Ferrer"
@@ -1294,10 +1348,531 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-02"
+      "updated": "2026-11-23"
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-16-ptau217-absolute-risk-mcsa-adni",
+      "section": "research",
+      "topics": [
+        "dementia",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-16",
+      "added": "2026-11-23",
+      "source": "JAMA Neurology",
+      "type": "Cohort study (two cohorts)",
+      "title": "Plasma p-tau217 with age, sex and APOE ε4 gives 5- and 10-year absolute risks of MCI in cognitively unimpaired adults",
+      "summary": "In two cohorts of cognitively unimpaired adults aged 60–90, higher plasma p-tau217 and older age were associated with higher 5- and 10-year absolute risk of progressing to MCI or dementia; APOE ε4 added little once p-tau217 was accounted for.",
+      "design": "Continuous-time multistate models of progression from cognitively unimpaired to MCI and dementia in the Mayo Clinic Study of Aging (n = 1,644; population-based, Olmsted County) and ADNI (n = 534), using baseline Fujirebio Lumipulse plasma p-tau217 and p-tau217/Aβ42, age, sex and APOE genotype.",
+      "points": [
+        "MCSA: comparing p-tau217 at the 90th v. 10th percentile (0.324 v. 0.072 pg/mL), hazard ratios for progression ranged from 2.62 (95% CI 2.02–3.46, male ε4−) to 3.02 (2.21–4.12, female ε4+).",
+        "ADNI replication: hazard ratios ranged from 2.08 (1.48–2.92, male ε4−) to 3.99 (2.59–6.13, male ε4+).",
+        "At age 75 in MCSA, 5-year MCI risk was 7% (5–8%) at the low p-tau217 value and 17% (13–20%) at the high value; 10-year risk was 15% (12–18%) v. 35% (29–41%).",
+        "At the high p-tau217 value, 5-year MCI risk rose from 6% at age 65 to 37% at age 85, and 10-year risk from 17% to 66% (all MCSA comparisons p < .001).",
+        "Results for the p-tau217/Aβ42 ratio were similar; the authors suggest uses in prognosis, counselling and prevention-trial enrichment."
+      ],
+      "caveats": [
+        "Observational cohorts; single assay platform (Lumipulse).",
+        "Mayo Clinic's release states the estimates need testing in more diverse populations and with other p-tau217 assays, and that biomarker testing is not currently recommended for people without cognitive symptoms.",
+        "Limitations section of the paper was not read for this item; caveats above are from the Mayo Clinic release and the abstract."
+      ],
+      "links": [
+        {
+          "label": "Algeciras-Schimnich et al., JAMA Neurology (16 Nov 2026), DOI 10.1001/jamaneurol.2026.4292",
+          "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2856722",
+          "quality": "peer"
+        },
+        {
+          "label": "Mayo Clinic News Network (16 Nov 2026)",
+          "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-study-shows-blood-biomarker-may-help-estimate-cognitive-impairment-risk",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-esmarter-digital-apoe-ptau217-disclosure",
+      "section": "research",
+      "topics": [
+        "dementia",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "source": "JAMA Neurology",
+      "type": "Randomised non-inferiority trial",
+      "title": "eSMARTER: self-guided digital return of APOE results non-inferior to clinician telehealth disclosure on anxiety, distress and knowledge",
+      "summary": "In a fully remote US trial of 651 adults aged 60–80, learning APOE genotype through a self-mediated digital platform met non-inferiority against clinician-led telehealth disclosure on anxiety, Alzheimer-specific distress and knowledge; optional later p-tau217 disclosure showed no between-group differences on these outcomes.",
+      "design": "Decentralised randomised (2:1) non-inferiority trial (NCT06459583) of digital platform v. clinician telehealth disclosure of APOE genotype, followed by optional plasma p-tau217 disclosure after 6 months; primary outcomes were change in PROMIS Anxiety, disease-specific distress and AD knowledge 1–7 days after disclosure.",
+      "points": [
+        "651 completed APOE disclosure (435 digital, 216 telehealth); mean age 68 (SD 4.7), 67% female, mean telephone MoCA 19 (SD 2); 10% APOE4 homozygous, 58% heterozygous.",
+        "Anxiety, disease-specific distress and knowledge each met the prespecified non-inferiority margins at 1–7 days.",
+        "500 participants took up p-tau217 disclosure; anxiety change to 1–7 days was −0.37 (telehealth) v. −0.84 (digital), p = .46; distress change −0.22 v. 0.52, p = .11.",
+        "At 6 weeks, more digital-arm participants recalled their APOE result incorrectly (14% v. 6%, p = .005), and satisfaction was lower in the digital arm."
+      ],
+      "caveats": [
+        "Authors' limitations: volunteers from a research registry screened for psychological readiness; sample 90% White and 78% college-educated; no comparison with unmediated results in health portals.",
+        "The digital platform had no voice-over; disclosure order (APOE then p-tau217) does not reflect current practice; risk-discordant results not tested; not powered for subgroups needing extra support.",
+        "The p-tau217 assay was research-use only; non-inferiority margins partly set by clinical judgement."
+      ],
+      "links": [
+        {
+          "label": "Langbaum et al., JAMA Neurology (18 Nov 2026), DOI 10.1001/jamaneurol.2026.4279",
+          "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2856813",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-whitehall-sleep-wake-profiles-dementia",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "source": "JAMA Network Open",
+      "type": "Prospective cohort (UK)",
+      "title": "Whitehall II: accelerometer-derived sleep-wake profiles with poor rest-activity rhythm linked to higher dementia risk and faster cognitive decline",
+      "summary": "In 3,973 dementia-free Whitehall II participants aged 60 or over, three of nine accelerometer-derived sleep-wake profiles, all with poorer rest-activity rhythm, were associated with higher 12-year dementia incidence and/or faster 10-year cognitive decline.",
+      "design": "Nine sleep-wake cycle profiles derived from 36 accelerometer metrics (rest-activity rhythm, daytime activity, sleep, chronotype) in 2012–2013; dementia from linked HES, mental health and mortality records to March 2025; global cognitive z score from 20-word recall, AH4, verbal fluency and Trail Making A and B over three waves.",
+      "points": [
+        "Median follow-up 12.3 years; 379 of 3,973 participants (median age 68.4, 26% women) developed dementia.",
+        "Against the reference profile (robust rhythm, more light activity, good sleep), dementia HR was 1.94 (95% CI 1.32–2.84) for an inactive profile with fragmented sleep and 1.96 (1.27–3.03) for a profile with disrupted rhythm and restless sleep.",
+        "In 3,806 participants with repeat cognition, 10-year decline was faster for the inactive profile (−0.14 SD; −0.26 to −0.02) and the most sedentary profile (−0.28; −0.44 to −0.13).",
+        "Participants with robust rhythm and higher physical activity had similar cognitive outcomes regardless of sleep."
+      ],
+      "caveats": [
+        "Authors' limitations: dementia subtypes not examined; participants healthier than the general population; some profiles underpowered; no sleep-disorder data.",
+        "Follow-up did not extend beyond the long preclinical phase, so reverse causation cannot be excluded; observational design; dementia ascertained from records."
+      ],
+      "links": [
+        {
+          "label": "Vidil et al., JAMA Network Open (18 Nov 2026), DOI 10.1001/jamanetworkopen.2026.44843",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856771",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-plasma-emtbr-tau-cte-autopsy",
+      "section": "research",
+      "topics": [
+        "brain-injury",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "source": "JAMA",
+      "type": "Autopsy-confirmed case series",
+      "title": "Plasma eMTBR-tau higher in high-stage CTE than low-stage or no CTE in 21 former American football players",
+      "summary": "In 21 former American-style football players with antemortem blood samples and later brain donation, plasma eMTBR-tau was higher in those with CTE, particularly high-stage CTE, while plasma p-tau217 was elevated only where Alzheimer neuropathological change coexisted.",
+      "design": "Case series of 21 male brain donors with research blood draws at Boston University (from 2008) and autopsy by October 2026; plasma eMTBR-tau (NULISA) and p-tau217 compared with CTE status, CTE stage and a cumulative tau burden score (0–33, 11 regions).",
+      "points": [
+        "18 had CTE (16 high-stage, 2 low-stage); 3 had none; 5 CTE cases had intermediate or high ADNC.",
+        "eMTBR-tau median 0.019 pg/mL in CTE v. 0.001 pg/mL without CTE (β = 1.61; 95% CI 0.51–2.70); differences held after excluding the 5 ADNC cases.",
+        "High-stage CTE exceeded low-stage (β = 1.79; 0.45–3.13) and no CTE (β = 1.78; 0.85–2.71); eMTBR-tau tracked tau burden (β = 0.71; 0.38–1.05).",
+        "p-tau217 was not associated with CTE: negative in 11 and intermediate in 5 donors without ADNC."
+      ],
+      "caveats": [
+        "Authors' limitations: small convenience sample of male former football players from one centre; few low-stage cases; no AD-only or other tauopathy comparison groups; age adjustment not feasible.",
+        "No AUC, sensitivity, specificity or thresholds reported; the authors state diagnostic accuracy and specificity remain to be established."
+      ],
+      "links": [
+        {
+          "label": "Miner et al., JAMA (19 Nov 2026), DOI 10.1001/jama.2026.24780",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2857054",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-cte-prevalence-without-contact-sport-meta",
+      "section": "research",
+      "topics": [
+        "brain-injury"
+      ],
+      "kind": "study",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "source": "JAMA Network Open",
+      "type": "Systematic review and meta-analysis",
+      "title": "CTE neuropathology found in about 1% of brain donors without documented contact-sport head impact exposure",
+      "summary": "A meta-analysis of 12 brain-bank cohorts (4,421 donors) estimated the prevalence of CTE pathology at roughly 1% in people with no documented contact-sport repetitive head impact exposure.",
+      "design": "PubMed and Embase to 23 February 2026; cohorts grouped as verified absence of contact-sport repetitive head impact (primary, 7 cohorts) or unscreened reference cohorts (5); random-effects (REML) pooling; Joanna Briggs Institute risk-of-bias checklist.",
+      "points": [
+        "Primary group (n = 1,604): 12 CTE cases; crude prevalence 0.75% (95% CI 0.43–1.30%); pooled 1.06% (0.10–10.79%), I² = 87%.",
+        "One outlier cohort contributed 5 of the 12 cases; excluding it, pooled prevalence was 0.70% (0.28–1.74%), I² = 6.6%.",
+        "Unscreened cohorts (n = 2,817): 17 cases, crude 0.60%; all 12 cohorts pooled 0.85% (0.24–2.89%)."
+      ],
+      "caveats": [
+        "Authors' limitations: brain-bank selection bias; 3 of 7 primary studies at high risk of bias; non-sport exposures (e.g. blast) incompletely captured, so the estimate may be a ceiling.",
+        "Few studies, wide CIs and high heterogeneity; changing diagnostic criteria and overlap with other tauopathies; TBI history inconsistently ascertained."
+      ],
+      "links": [
+        {
+          "label": "Mastrodicasa et al., JAMA Network Open (18 Nov 2026), DOI 10.1001/jamanetworkopen.2026.43928",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856774",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-glioma-preadjuvant-cognition-survival-meta",
+      "section": "research",
+      "topics": [
+        "neuro-conditions",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-18",
+      "added": "2026-11-23",
+      "source": "Preprints.org (preprint)",
+      "type": "Systematic review and meta-analysis (preprint)",
+      "title": "Objective cognitive impairment before adjuvant treatment associated with about twice the hazard of death in adult diffuse glioma",
+      "summary": "A preprint meta-analysis of cohorts of adults with diffuse glioma found that impaired performance on standardised cognitive tests before adjuvant therapy was associated with shorter overall survival, most clearly in high-grade disease.",
+      "design": "MEDLINE search to 2 October 2026; 25 reports from 20 cohorts (about 3,900 patients) linking pre-adjuvant standardised test performance to overall or progression-free survival; QUIPS risk of bias; random-effects pooling (REML, Hartung–Knapp); GRADE certainty.",
+      "points": [
+        "Primary analysis (9 cohorts, 1,468 patients): impaired v. unimpaired performance, overall survival HR 1.91 (95% CI 1.53–2.40; I² = 3%); adjusted estimates only (k = 6) HR 2.09 (1.75–2.49).",
+        "High-grade glioma (k = 5) HR 2.19 (1.66–2.90); lower-grade glioma (k = 3) HR 1.60 (0.67–3.84).",
+        "Domain estimates: executive function HR 2.11 (1.12–3.97; k = 4); verbal fluency 2.37 (1.29–4.37; k = 2); memory 2.30 (0.83–6.35; k = 3).",
+        "Certainty of evidence rated low."
+      ],
+      "caveats": [
+        "Preprint, not peer reviewed.",
+        "Authors note incomplete adjustment sets and often high risk of bias, so independence from established prognostic factors is unconfirmed; they call for individual-participant data analyses.",
+        "Single-database search; domain-specific estimates rest on two to four cohorts."
+      ],
+      "links": [
+        {
+          "label": "Mavroudis et al., Preprints.org (posted 18 Nov 2026), DOI 10.20944/preprints202611.1880.v1",
+          "url": "https://www.preprints.org/manuscript/202611.1880",
+          "quality": "preprint"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16-ar1001-polaris-ad-phase3",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "trial",
+      "date": "2026-11-16",
+      "added": "2026-11-23",
+      "source": "AriBio (press release) / CTAD 2026",
+      "type": "Phase 3 trial result (topline)",
+      "title": "AR1001 (mirodenafil) phase 3 POLARIS-AD: CDR-SB primary objective met in the monotherapy population, not in the overall population",
+      "summary": "AriBio reported at CTAD 2026 that its once-daily oral drug AR1001 slowed CDR-SB decline over 52 weeks in early Alzheimer's disease among participants not taking cholinesterase inhibitors or memantine, but not in the full trial population.",
+      "points": [
+        "Randomised, double-blind, placebo-controlled; 1,535 participants at about 230 sites in 13 countries; AR1001 30 mg daily for 52 weeks; primary objective required significance in either prespecified population.",
+        "Monotherapy population (n = 604): CDR-SB difference −0.44 (p = 0.0266), described by the company as 31% slowing; MMSE +0.7 (p = 0.0232, nominal); ADAS-Cog13 −1.16 (p = 0.0798).",
+        "Overall population: CDR-SB difference −0.11 (p = 0.4015).",
+        "Adverse events 69.0% v. 66.4%; discontinuation for adverse events 5.2% v. 1.7%; diarrhoea, falls and dizziness more frequent on AR1001."
+      ],
+      "caveats": [
+        "Company topline data presented at a conference; not peer reviewed; no confidence intervals released.",
+        "The positive result is in one of two prespecified populations; the monotherapy signal originated in a subgroup of a phase 2 trial that missed its overall endpoint (NeurologyLive).",
+        "Secondary and biomarker results not adjusted for multiplicity in the reports read. Not approved by any regulator; open-label extension expected to finish Q3 2027."
+      ],
+      "links": [
+        {
+          "label": "AriBio press release via GlobeNewswire (16 Nov 2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/17/3404242/0/en/aribio-s-oral-ar1001-meets-primary-efficacy-objective-in-prespecified-monotherapy-population-in-phase-3-polaris-ad-trial.html",
+          "quality": "company"
+        },
+        {
+          "label": "NeurologyLive (17 Nov 2026)",
+          "url": "https://www.neurologylive.com/view/ar1001-slows-decline-monotherapy-group-phase-3-alzheimer-trial",
+          "quality": "secondary"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05531526 (POLARIS-AD)",
+          "url": "https://clinicaltrials.gov/study/NCT05531526",
+          "quality": "official"
+        },
+        {
+          "label": "NIHR Dementia Researcher — CTAD 2026 round-up (21 Nov 2026)",
+          "url": "https://www.dementiaresearcher.nihr.ac.uk/ctad-2026-alzheimers-trial-news-round-up/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16-lecanemab-clarity-ad-five-year-lte",
+      "section": "research",
+      "also": [
+        "practice"
+      ],
+      "topics": [
+        "dementia"
+      ],
+      "kind": "trial",
+      "date": "2026-11-16",
+      "added": "2026-11-23",
+      "source": "Eisai and Biogen (press release) / CTAD 2026",
+      "type": "Open-label extension v. external cohorts",
+      "title": "Lecanemab: five-year Clarity AD extension data compared with ADNI and BioFINDER natural-history cohorts",
+      "summary": "Eisai and Biogen presented five-year data from the Clarity AD open-label extension at CTAD 2026, comparing CDR-SB change in 351 continuously treated participants with external natural-history cohorts.",
+      "points": [
+        "Core trial randomised 1,795 people; 95% of completers entered the extension; 351 received lecanemab continuously for five years.",
+        "CDR-SB difference v. ADNI: −1.00 (3 years), −1.78 (4 years), −2.05 (5 years); v. BioFINDER: −1.42, −2.24, −2.54.",
+        "Progression to the next stage by five years: 61.9% v. 77.5% in ADNI (company-reported relative risk reduction 36%).",
+        "ARIA-E 13.5% in months 0–12, then 3.6%, 1.1%, 1.3% and 0.6% in later 12-month intervals."
+      ],
+      "caveats": [
+        "Company press release of conference data; not peer reviewed.",
+        "Comparators are external and observational, not randomised; BioFINDER includes only MCI with lower baseline CDR-SB; missing values imputed from control data.",
+        "Five-year figures come from a 351-person subset; no p-values or confidence intervals given."
+      ],
+      "links": [
+        {
+          "label": "Eisai/Biogen press release via GlobeNewswire (16 Nov 2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/16/3404222/0/en/new-five-year-lecanemab-data-from-clarity-ad-study-long-term-extension-presented-at-ctad-2026.html",
+          "quality": "company"
+        },
+        {
+          "label": "NIHR Dementia Researcher — CTAD 2026 round-up (21 Nov 2026)",
+          "url": "https://www.dementiaresearcher.nihr.ac.uk/ctad-2026-alzheimers-trial-news-round-up/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-tofersen-nice-draft-not-recommended",
+      "section": "mnd",
+      "topics": [
+        "trials",
+        "services"
+      ],
+      "kind": "policy",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "source": "My Name'5 Doddie Foundation; NICE",
+      "type": "NICE draft guidance",
+      "tracker": "tofersen",
+      "title": "NICE committee's preliminary decision does not recommend tofersen for SOD1-ALS; further analyses requested from Biogen",
+      "summary": "After its first meeting on 22 October 2026, the NICE committee appraising tofersen (ID3767) reached a preliminary decision not to recommend NHS funding for ALS caused by SOD1 variants, and asked Biogen for further analyses, according to the My Name'5 Doddie Foundation (19 November 2026).",
+      "points": [
+        "The committee heard from MND clinical and patient experts and from Biogen on 22 October 2026, then reached its decision in a closed session.",
+        "Reported reasons: the committee asked Biogen for additional analyses that better reflect the SOD1 population, and wants more certainty that tofersen offers value for money to the NHS.",
+        "The Foundation reports that the committee acknowledged the evidence given by patient and clinical representatives.",
+        "Professor Ammar Al-Chalabi (King's College London) is quoted as saying more than one round of appraisal is not unusual for highly specialised treatments.",
+        "NICE's project page still lists 17 March 2027 as the expected publication date."
+      ],
+      "who": "People with SOD1-ALS in England and Wales, MND care centres and neurology services delivering intrathecal tofersen; the outcome does not change MHRA licensing.",
+      "dates": [
+        "Committee meeting 1: 22 October 2026",
+        "Preliminary decision reported: 19 November 2026",
+        "NICE expected publication date: 17 March 2027"
+      ],
+      "caveats": [
+        "The NICE draft guidance document and the MND Association's statement could not be read for this item; details come from the My Name'5 Doddie Foundation's summary.",
+        "The source does not give consultation dates, the date of the next committee meeting, or any effect on Biogen's early access programme.",
+        "The NICE project page, when read on 23 November 2026, did not yet show the draft guidance in its timeline.",
+        "MND Scotland's research-news listing shows an item on NICE's initial outcome for tofersen dated 20 November 2026; the article itself could not be opened."
+      ],
+      "links": [
+        {
+          "label": "My Name'5 Doddie Foundation — Tofersen update: NICE initial appraisal decision (19 Nov 2026)",
+          "url": "https://www.myname5doddie.co.uk/news-and-stories/tofersen-update-nice-initial-appraisal-decision/",
+          "quality": "secondary"
+        },
+        {
+          "label": "NICE — tofersen for SOD1-ALS (ID3767), project information",
+          "url": "https://www.nice.org.uk/guidance/indevelopment/gid-hst10062",
+          "quality": "official"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16-qrl201-fda-ind-conqur",
+      "section": "mnd",
+      "topics": [
+        "trials"
+      ],
+      "kind": "trial",
+      "date": "2026-11-16",
+      "added": "2026-11-23",
+      "source": "QurAlis (press release)",
+      "type": "Regulatory clearance",
+      "title": "FDA clears IND for STMN2-targeting antisense QRL-201; QurAlis plans pivotal CONQUR trial in the US from the first half of 2027",
+      "summary": "QurAlis announced that the FDA has cleared its Investigational New Drug application for QRL-201, an antisense oligonucleotide intended to restore stathmin-2, allowing a planned pivotal US trial, CONQUR, to proceed.",
+      "points": [
+        "CONQUR is planned to start in the first half of 2027; the company says further design details will follow in early 2027. Phase, sample size, endpoints and sites were not given.",
+        "The release restates ANQUR phase 1/2 results (NCT05633459): in the dose-range phase (n = 52), ALSFRS-R decline was 50% slower with 10 mg than placebo at day 253 (p < 0.05).",
+        "Biomarkers reported: CSF pNfH 46% below baseline with 3 mg at day 197 (p < 0.01); plasma NfL 18% below baseline with 3 mg at day 337 and 36% below with 10 mg at day 421.",
+        "The ANQUR open-label extension (41 participants on 3 mg) runs in Canada, the UK and the EU; CONQUR clearance covers the US only."
+      ],
+      "caveats": [
+        "Company press release; the ANQUR figures have not been read in a peer-reviewed paper.",
+        "Plasma NfL with 3 mg versus placebo (31% lower) did not reach significance (p = 0.07).",
+        "Small dose-groups; efficacy measures were exploratory in a phase 1/2 study."
+      ],
+      "links": [
+        {
+          "label": "QurAlis press release (Business Wire) via Yahoo Finance (16 Nov 2026)",
+          "url": "https://finance.yahoo.com/healthcare/articles/quralis-receives-fda-clearance-ind-080000715.html",
+          "quality": "company"
+        },
+        {
+          "label": "ALS News Today (19 Nov 2026)",
+          "url": "https://alsnewstoday.com/news/experimental-treatment-slows-als-progression-50-trial/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-10-pure-motor-als-negative-emotion-discrimination",
+      "section": "mnd",
+      "also": [
+        "research"
+      ],
+      "topics": [
+        "cognition",
+        "neuro-conditions",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-10",
+      "added": "2026-11-23",
+      "source": "Journal of Neurology",
+      "type": "Cross-sectional case-control study",
+      "title": "People with 'pure motor' ALS discriminated negative facial emotions less well than matched controls",
+      "summary": "In 35 people with ALS classified as cognitively and behaviourally unimpaired by the revised Strong criteria and ECAS, discrimination of negative facial emotions was poorer than in 35 matched controls, with no group difference on a non-emotional face-matching task.",
+      "design": "Cross-sectional comparison of 35 people with pure motor ALS (revised Strong criteria and ECAS, no clinically relevant mood disturbance) and 35 controls matched for age, sex and education, using a shortened five-emotion Facial Emotion Intensity Rating Test (FEIRT-CIC-SF) and the Facial Sex Matching Task (FSMT).",
+      "points": [
+        "Discrimination of negative emotions was poorer in patients than controls (p = 0.011, Cohen's d = 0.63).",
+        "The group difference did not vary significantly across anger, fear, sadness and disgust (p = 0.178), nor differ significantly from the gap for happiness (p = 0.459).",
+        "No significant group difference on the FSMT, a screen for non-emotional face discrimination.",
+        "The authors suggest ECAS-based classification may underestimate social-cognitive involvement in ALS."
+      ],
+      "caveats": [
+        "Cross-sectional; small sample (35 per group).",
+        "The authors state that the relationship to later cognitive or behavioural change, and the clinical utility and reliability of the measure, are unknown."
+      ],
+      "links": [
+        {
+          "label": "Meyer, Sollberger et al., Journal of Neurology (online 10 Nov 2026), DOI 10.1007/s00415-026-14241-x",
+          "url": "https://link.springer.com/article/10.1007/s00415-026-14241-x",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-27-global-als-genetic-testing-recommendations",
+      "section": "mnd",
+      "topics": [
+        "services",
+        "science"
+      ],
+      "kind": "policy",
+      "date": "2026-10-27",
+      "added": "2026-11-23",
+      "source": "Brain",
+      "type": "Consensus recommendations",
+      "title": "International Alliance of ALS/MND Associations publishes global recommendations on genetic counselling and testing in ALS",
+      "summary": "A Genetics Task Force convened by the International Alliance of ALS/MND Associations published consensus recommendations setting minimum and aspirational standards for genetic counselling, testing and laboratory practice in ALS across different resource settings.",
+      "points": [
+        "Genetic testing, with counselling before and after, to be offered to everyone diagnosed with ALS regardless of family history, finances or local availability of gene-targeted treatment; testing remains voluntary.",
+        "Minimum standard: testing of SOD1, C9orf72, FUS and TARDBP; comprehensive testing such as whole-genome sequencing is the aspirational standard.",
+        "Testing to be integrated into diagnosis or offered as soon as possible after it; counselling ideally by a genetic counsellor, otherwise by trained care-team members, with group counselling as an option.",
+        "Developed through a structured iterative consensus process with lived-experience input; final recommendations approved by anonymous vote at an in-person meeting."
+      ],
+      "who": "Neurologists, MND care teams, genetic services and people with MND and their relatives.",
+      "dates": [
+        "Published online in Brain 27 October 2026",
+        "ALS News Today coverage 20 November 2026"
+      ],
+      "links": [
+        {
+          "label": "Salmon … Al-Chalabi, Brain (online 27 Oct 2026), DOI 10.1093/brain/awag375",
+          "url": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag375/9003259?login=false",
+          "quality": "peer"
+        },
+        {
+          "label": "ALS News Today (20 Nov 2026)",
+          "url": "https://alsnewstoday.com/news/experts-urge-global-genetic-testing-als-patients-regardless-family-history/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-bps-accreditation-review",
+      "section": "practice",
+      "topics": [
+        "profession"
+      ],
+      "kind": "policy",
+      "date": "2026-11-20",
+      "added": "2026-11-23",
+      "source": "British Psychological Society",
+      "type": "Professional body announcement",
+      "title": "BPS trustees approve a comprehensive review of the Society's programme accreditation process",
+      "summary": "The British Psychological Society announced that its Board of Trustees has approved a full review of how it accredits psychology programmes, with particular attention to postgraduate provision; options are to go to education providers for consultation in the New Year.",
+      "points": [
+        "The review follows feedback from education providers in all four UK nations and cites financial pressures, changes in higher education and training, and limited academic workforce capacity.",
+        "Postgraduate provision is singled out, especially staff–student ratios.",
+        "An external consultant will be appointed; the work includes benchmarking against comparable accrediting bodies, developing alternative accreditation models and consulting providers and subject experts.",
+        "The announcement does not name specific programmes (for example doctoral clinical psychology or neuropsychology qualifications) and does not state whether current accreditations are affected."
+      ],
+      "who": "Psychology education and training providers, including postgraduate and doctoral programmes accredited by the BPS, and psychologists involved in training and supervision.",
+      "dates": [
+        "Announced 20 November 2026",
+        "Options to be shared with providers for consultation in the New Year (no date given)"
+      ],
+      "links": [
+        {
+          "label": "BPS news — An update to the BPS's accreditation processes (20 Nov 2026)",
+          "url": "https://www.bps.org.uk/news/update-bpss-accreditation-processes",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-ncnn-newcastle-aria-6m",
+      "section": "practice",
+      "also": [
+        "mnd"
+      ],
+      "topics": [
+        "abi-policy",
+        "services"
+      ],
+      "kind": "news",
+      "date": "2026-11-19",
+      "added": "2026-11-23",
+      "source": "ACNR (from a Newcastle Hospitals news release)",
+      "type": "Funding",
+      "title": "£6.2m partnership with ARIA to expand the NHS National Centre for Neurotechnology and Neurorestoration in Newcastle",
+      "summary": "Newcastle upon Tyne Hospitals NHS Foundation Trust, Newcastle University and the Advanced Research and Invention Agency (ARIA) announced £6.2m for the National Centre for Neurotechnology and Neurorestoration (NCNN), the NHS centre set up in 2025 for clinical trials of implanted neurotechnologies.",
+      "points": [
+        "The money is for additional clinical trials, specialist facilities, new treatment development, and recruiting and training clinical, technical and research staff.",
+        "It also funds expanded space for neurotechnology developers, multi-site studies with more NHS organisations and research institutions, and international partnerships.",
+        "Technologies named: brain–computer interfaces, neuromodulation and neuroprosthetics. Conditions named: Parkinson's disease, epilepsy, motor neurone disease, spinal cord injury, and difficulties with memory, thinking and concentration.",
+        "No specific trials or funding period are given."
+      ],
+      "caveats": [
+        "Details come from a specialist-press summary of the trust's news release; the release itself and any ARIA announcement were not read."
+      ],
+      "links": [
+        {
+          "label": "ACNR — £6.2m neurotechnology investment in Newcastle (20 Nov 2026)",
+          "url": "https://acnr.co.uk/neurotechnology-investment-newcastle/",
+          "quality": "secondary"
+        },
+        {
+          "label": "Newcastle Hospitals — UK's National Centre for Neurotechnology and Neurorestoration established (Nov 2025)",
+          "url": "https://www.newcastle-hospitals.nhs.uk/news/newcastle-experts-establish-the-uks-new-national-centre-for-neurotechnology-and-neurorestoration/",
+          "quality": "official"
+        }
+      ]
+    },
     {
       "id": "2026-11-12-ewcop-cd-hoarding-capacity",
       "section": "practice",
@@ -3437,6 +4012,14 @@
       "url": "https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty/uk-supreme-court-2026-judgment-on-what-constitutes-a-deprivation-of-liberty"
     },
     {
+      "date": "2027-01-31",
+      "approx": true,
+      "date_label": "New Year 2027",
+      "section": "practice",
+      "title": "BPS to share accreditation review options with education providers for consultation",
+      "url": "https://www.bps.org.uk/news/update-bpss-accreditation-processes"
+    },
+    {
       "date": "2027-02-10",
       "end": "2027-02-13",
       "section": "research",
@@ -3528,10 +4111,11 @@
     },
     {
       "date": "2027-06-30",
+      "date_label": "H1 2027",
       "approx": true,
       "section": "mnd",
-      "title": "QRL-201 pivotal phase 3 planned (2027)",
-      "url": "https://www.neurologylive.com/view/quralis-reports-anqur-interim-data-stathmin-2-targeting-agent-qrl-201-als"
+      "title": "QRL-201: pivotal CONQUR trial planned to start in the US (first half of 2027)",
+      "url": "https://www.biospace.com/press-releases/quralis-receives-fda-clearance-for-ind-application-of-qrl-201-for-the-treatment-of-als-clearing-a-path-to-initiation-of-pivotal-clinical-trial-in-the-u-s"
     },
     {
       "date": "2027-07-18",
@@ -3540,6 +4124,22 @@
       "title": "Alzheimer's Association International Conference (AAIC) 2027",
       "where": "Chicago",
       "url": "https://istaart.alz.org/events/item/23/657"
+    },
+    {
+      "date": "2027-09-30",
+      "approx": true,
+      "date_label": "Q3 2027",
+      "section": "mnd",
+      "title": "CB03-154 (Kv7.2/7.3 opener) pivotal phase 2/3 topline expected (China, n = 255)",
+      "url": "https://www.neurologylive.com/view/trial-enrollment-complete-pivotal-phase-2-3-study-cb03-154-als"
+    },
+    {
+      "date": "2027-09-30",
+      "approx": true,
+      "date_label": "Q3 2027",
+      "section": "research",
+      "title": "AR1001 POLARIS-AD open-label extension expected to conclude (Q3 2027)",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404242/0/en/aribio-s-oral-ar1001-meets-primary-efficacy-objective-in-prespecified-monotherapy-population-in-phase-3-polaris-ad-trial.html"
     },
     {
       "date": "2027-12-06",
