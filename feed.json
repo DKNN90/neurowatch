@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T07:01:22Z",
-  "next_update": "2026-11-30",
+  "generated_at": "2026-11-30T07:00:21Z",
+  "next_update": "2026-12-07",
   "about": "A personal tracker of clinical neuropsychology research and UK practice developments, with a dedicated section on motor neurone disease. Each item is a neutral summary of a published study or public document: for research, the design, findings and stated limitations; for policy, what it says, who it affects and when. Every item links to its source.",
   "coverage_note": "Seed edition covering publications up to 26 October 2026, weighted to the preceding three months. Updated every Monday.",
   "ahead_blurb": "Conferences, decision dates, deadlines and expected trial readouts across all three sections.",
@@ -147,14 +147,14 @@
       "name": "Alzheimer's Research UK — news",
       "section": "research",
       "url": "https://www.alzheimersresearchuk.org/about-us/latest/news/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "ukri",
       "name": "UKRI — news",
       "section": "research",
       "url": "https://www.ukri.org/news/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "govuk-dhsc",
@@ -175,7 +175,7 @@
       "name": "UK Parliament — bills",
       "section": "practice",
       "url": "https://bills.parliament.uk/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "bps",
@@ -217,21 +217,21 @@
       "name": "MND Association — research news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/research/latest-news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "mnda-news",
       "name": "MND Association — latest news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/media/latest-news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "mnd-smart",
       "name": "MND-SMART",
       "section": "mnd",
       "url": "https://mnd-smart.org/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "experts-als",
@@ -293,7 +293,8 @@
         "Whether arrangements amount to a deprivation of liberty is now a multifactorial judgment about the person's concrete situation, not a single acid test.",
         "A person lacking capacity on residence and care can give subjective consent (awareness, basic understanding, acceptance) that takes the arrangements outside Article 5; serious doubt means consent cannot be concluded.",
         "DHSC guidance asks bodies to review existing DoLS authorisations as soon as practicable, and to take a cautious approach to borderline cases in the short term.",
-        "The 2008 DoLS Code of Practice was republished on 2 June 2026 but does not fully reflect the new test."
+        "The 2008 DoLS Code of Practice was republished on 2 June 2026 but does not fully reflect the new test.",
+        "Sheffield Teaching Hospitals v AB [2026] EWCOP 66 (T3): planned caesarean with contingency sedation and restraint in an acute hospital held not to be a deprivation of liberty; the judge did not assume the Ferreira/FG approach survives AGNI."
       ],
       "timeline": [
         {
@@ -342,13 +343,19 @@
           "done": true
         },
         {
+          "date": "2026-11-28",
+          "label": "Sheffield Teaching Hospitals v AB [2026] EWCOP 66: no DoL for planned inpatient treatment in acute hospital (reported 28 Nov)",
+          "done": true,
+          "approx": true
+        },
+        {
           "date": "2026-12",
           "label": "Revised NHS England MCA/DoLS training materials due",
           "done": false,
           "approx": true
         }
       ],
-      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 23 November 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026.",
+      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 30 November 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026.",
       "bodies": [
         "UK Supreme Court",
         "DHSC",
@@ -384,9 +391,14 @@
           "label": "Mental Capacity Law and Policy — Post-AGNI case tracker",
           "url": "https://www.mentalcapacitylawandpolicy.org.uk/post-agni-case-tracker/",
           "quality": "secondary"
+        },
+        {
+          "label": "Mental Capacity Law and Policy — DoL in hospital after AGNI: [2026] EWCOP 66 (28 Nov 2026)",
+          "url": "https://www.mentalcapacitylawandpolicy.org.uk/deprivation-of-liberty-in-hospital-after-agni-the-first-detailed-judicial-consideration/",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "amyloid-mabs",
@@ -448,7 +460,7 @@
           "done": true
         }
       ],
-      "next": "No committee date or decision deadline has been set. As of 23 November 2026 the NICE project pages for lecanemab (ID4043) and donanemab (ID6222) list no new entries, and this feed found no further reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access.",
+      "next": "No committee date or decision deadline has been set. As of 30 November 2026 the NICE pages for lecanemab (ID4043) and donanemab (ID6222) still show expected publication 'TBC', and this feed found no confirmed new reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access.",
       "bodies": [
         "NICE",
         "NHS England",
@@ -487,7 +499,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "dementia-diagnosis",
@@ -547,7 +559,7 @@
           "done": true
         }
       ],
-      "next": "Projects report through UKRI's staged funding; no milestone dates published as of 23 November 2026.",
+      "next": "Projects report through UKRI's staged funding; no milestone dates published, and nothing new found as of 30 November 2026.",
       "bodies": [
         "UKRI",
         "DHSC",
@@ -590,7 +602,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "abi-plan",
@@ -628,7 +640,7 @@
           "done": true
         }
       ],
-      "next": "No date announced as of 23 November 2026.",
+      "next": "No date announced; no publication found as of 30 November 2026.",
       "bodies": [
         "DHSC"
       ],
@@ -649,7 +661,7 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "assisted-dying",
@@ -701,7 +713,7 @@
           "done": true
         }
       ],
-      "next": "Coverage of the vote reports the issue is unlikely to return before a general election; any further attempt would need a new private member's bill. This feed found no new bill or parliamentary stage for England and Wales as of 23 November 2026.",
+      "next": "Any further attempt would need a new private member's bill; no new bill or parliamentary stage for England and Wales found as of 30 November 2026. Nation.Cymru reported on 29 November 2026 a letter from Labour MPs and peers asking the Prime Minister to make time for a further Commons vote; Downing Street said any change in the law is for Parliament.",
       "bodies": [
         "House of Commons",
         "House of Lords"
@@ -721,9 +733,14 @@
           "label": "Pharmaceutical Journal — assisted dying bill defeated",
           "url": "https://pharmaceutical-journal.com/article/news/assisted-dying-bill-defeated-in-house-of-commons",
           "quality": "secondary"
+        },
+        {
+          "label": "Nation.Cymru — Welsh Labour MPs back fresh push for assisted dying law (29 Nov 2026)",
+          "url": "https://nation.cymru/news/welsh-labour-mps-back-fresh-push-for-assisted-dying-law/",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "tofersen",
@@ -787,7 +804,7 @@
           "approx": true
         }
       ],
-      "next": "Biogen has been asked for further analyses. Consultation dates and the next committee date were not found as of 23 November 2026; NICE's project page still lists 17 March 2027 as the expected publication date.",
+      "next": "Biogen has been asked for further analyses. As of 30 November 2026 NICE's project page shows no draft guidance, consultation dates or second committee date, and still lists 17 March 2027 as the expected publication date. A UK news aggregator on 28 November reported the draft guidance as open to consultation; this could not be confirmed on a NICE or MND Association page.",
       "bodies": [
         "Biogen",
         "MHRA",
@@ -823,9 +840,14 @@
           "label": "My Name'5 Doddie Foundation — NICE initial appraisal decision (19 Nov 2026)",
           "url": "https://www.myname5doddie.co.uk/news-and-stories/tofersen-update-nice-initial-appraisal-decision/",
           "quality": "secondary"
+        },
+        {
+          "label": "Brit Brief: MND drug tofersen rejected for NHS use (28 Nov 2026)",
+          "url": "https://britbrief.co.uk/health/public/mnd-drug-tofersen-rejected-for-nhs-use-despite-symptom-relief.html",
+          "quality": "lower"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "ulefnersen",
@@ -842,7 +864,8 @@
       "points": [
         "FUSION met its primary joint-rank endpoint (ALSFRS-R change, time to rescue, ventilation-free survival) at 72 weeks, p = 0.0005, n = 73.",
         "Otsuka holds the rights and plans expedited discussions with the FDA and other regulators; an early access programme is open.",
-        "Full data are yet to be presented or peer reviewed."
+        "Full data are yet to be presented or peer reviewed.",
+        "Ionis's Q3 2026 results (9 November 2026) list the US regulatory submission for ulefnersen under 2027, with FUSION data to be shared with health authorities."
       ],
       "timeline": [
         {
@@ -855,9 +878,15 @@
           "label": "Full results at a medical congress and in a peer-reviewed paper",
           "done": false,
           "approx": true
+        },
+        {
+          "date": "2027",
+          "label": "US regulatory submission (Ionis key events table)",
+          "done": false,
+          "approx": true
         }
       ],
-      "next": "Detailed results and regulatory submissions; no submission or filing acceptance announced by Ionis or Otsuka as of 23 November 2026.",
+      "next": "Ionis lists the US submission for 2027; no filing, conference presentation or publication of full FUSION data announced as of 30 November 2026.",
       "bodies": [
         "Ionis",
         "Otsuka",
@@ -873,9 +902,14 @@
           "label": "MND Association — FUSION results summary",
           "url": "https://www.mndassociation.org/media/latest-news/drug-trial-rare-genetic-form-mnd-results-look-encouraging",
           "quality": "secondary"
+        },
+        {
+          "label": "Ionis Q3 2026 results via BioSpace (9 Nov 2026)",
+          "url": "https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs",
+          "quality": "company"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "experts-als",
@@ -914,7 +948,7 @@
           "approx": true
         }
       ],
-      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (checked 23 November 2026). CervoMed expects first neflamapimod dosing in Q1 2027.",
+      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (232 consented, 183 randomised), with no new announcement found as of 30 November 2026. CervoMed expects first neflamapimod dosing in Q1 2027.",
       "bodies": [
         "UK MND Research Institute",
         "NIHR",
@@ -952,7 +986,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "mnd-smart",
@@ -1000,7 +1034,7 @@
           "approx": true
         }
       ],
-      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). The trial-drugs page lists only tacrolimus as currently tested (checked 23 November 2026).",
+      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). No new MND-SMART announcement found as of 30 November 2026.",
       "bodies": [
         "University of Edinburgh",
         "MND Association"
@@ -1032,7 +1066,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "combat-als",
@@ -1069,7 +1103,7 @@
           "approx": true
         }
       ],
-      "next": "Topline results expected by the end of 2026. No readout found as of 23 November 2026: MediciNova's investor news page lists no release after 12 October 2026.",
+      "next": "Topline results expected by the end of 2026. No readout found as of 30 November 2026: the latest MediciNova news found is the 12 October 2026 shareholder update, which said MN-166 ALS topline results were nearing.",
       "bodies": [
         "MediciNova"
       ],
@@ -1100,7 +1134,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "ap-101",
@@ -1132,7 +1166,7 @@
           "approx": true
         }
       ],
-      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. No further news found as of 23 November 2026.",
+      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. AL-S Pharma's news page shows nothing after 26 October 2026 as of 30 November 2026.",
       "bodies": [
         "AL-S Pharma"
       ],
@@ -1148,7 +1182,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "primec",
@@ -1166,7 +1200,8 @@
         "NeuroSense reports its phase 2b met a primary endpoint of reduced blood TDP-43.",
         "The MND Association notes the analysis is unpublished and the trial was not designed to establish efficacy.",
         "NeuroSense says the FDA has cleared it to start the pivotal phase 3 PARAGON trial, to run mainly in the US; design details have not been published.",
-        "NeuroSense plans a New Drug Submission to Health Canada, now targeted for March 2027 (previously December 2026) to include a new NfL analysis from PARADIGM; the company says Health Canada has no concerns with the revised timing."
+        "NeuroSense plans a New Drug Submission to Health Canada, now targeted for March 2027 (previously December 2026) to include a new NfL analysis from PARADIGM; the company says Health Canada has no concerns with the revised timing.",
+        "NeuraLight reported on 25 November 2026 an exploratory eye-movement biomarker analysis of a 36-person PARADIGM sub-cohort (p = 0.04 at six months); NeuroSense described it as requiring confirmation."
       ],
       "timeline": [
         {
@@ -1185,6 +1220,11 @@
           "done": true
         },
         {
+          "date": "2026-11-25",
+          "label": "NeuraLight reports exploratory eye-movement biomarker analysis of PARADIGM sub-cohort",
+          "done": true
+        },
+        {
           "date": "2027",
           "label": "PARAGON phase 3 start (no date given)",
           "done": false,
@@ -1198,7 +1238,7 @@
           "approx": true
         }
       ],
-      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given. No new PrimeC announcement found between 16 and 23 November 2026.",
+      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given (as of 30 November 2026).",
       "bodies": [
         "NeuroSense"
       ],
@@ -1222,9 +1262,14 @@
           "label": "NeuroSense press release via PR Newswire (2 Nov 2026)",
           "url": "https://www.prnewswire.com/il/news-releases/neurosense-to-strengthen-primec-canadian-als-submission-with-new-nfl-data-302926488.html",
           "quality": "company"
+        },
+        {
+          "label": "NeuraLight press release via BioSpace (25 Nov 2026)",
+          "url": "https://www.biospace.com/press-releases/neuralights-precision-brain-function-biomarkers-detect-statistically-significant-treatment-effect-in-neurosenses-phase-2b-als-clinical-trial",
+          "quality": "company"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "trcn-1023",
@@ -1259,7 +1304,7 @@
           "approx": true
         }
       ],
-      "next": "Further enrolment; no results date announced (no new announcement found as of 23 November 2026).",
+      "next": "Further enrolment in FUNCTION ALS; no results date announced (no new announcement found as of 30 November 2026).",
       "bodies": [
         "Trace Neuroscience"
       ],
@@ -1290,7 +1335,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "pridopidine",
@@ -1331,7 +1376,7 @@
           "approx": true
         }
       ],
-      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 23 November 2026.",
+      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 30 November 2026.",
       "bodies": [
         "Prilenia",
         "Ferrer"
@@ -1348,10 +1393,479 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-21-paquid-chronic-loneliness-dementia",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-21",
+      "added": "2026-11-30",
+      "source": "Aging & Mental Health",
+      "type": "Prospective population cohort",
+      "title": "Paquid: chronic, but not occasional, loneliness associated with 38% higher 20-year dementia risk",
+      "summary": "In the Bordeaux Paquid cohort, older adults reporting loneliness at three or four of four visits over eight years had a 38% higher risk of dementia over the following 20 years than those never lonely; occasional loneliness was not significantly associated.",
+      "design": "Prospective cohort (Paquid, south-west France, from 1988; 3,777 adults aged 65+) in which loneliness was asked by a single item at four visits over eight years; 1,540 dementia-free participants with sufficient data were grouped as never (743), occasionally (530) or chronically (267) lonely and followed for incident dementia for 20 years.",
+      "points": [
+        "560 incident dementia cases; incidence 33.1% (never lonely), 34.5% (occasional) and 49.1% (chronic).",
+        "Chronic loneliness was associated with 38% higher dementia risk than never lonely; occasional loneliness was not significantly associated.",
+        "Excluding 405 participants with mild cognitive impairment did not change the chronic-loneliness association; transient loneliness showed a non-significant lower-risk trend.",
+        "Models adjusted for sex, education, living arrangements, depressive symptoms and general health; about 70% of the chronically lonely group lived alone."
+      ],
+      "caveats": [
+        "Figures are from news reports (Euronews via Yahoo; ScienceAlert); the paper itself could not be read this run and hazard ratios with confidence intervals were not available in the reports.",
+        "Limitations reported: single-item loneliness measure about the previous week at visits years apart; exclusion of those who died or developed dementia in the first eight years (authors suggest possible underestimation); observational, with possible reverse causation.",
+        "Exact publication date of the paper not confirmed; date used is that of the first news report (21 Nov 2026)."
+      ],
+      "links": [
+        {
+          "label": "Simon et al., Aging & Mental Health (2026), DOI 10.1080/13607863.2026.2733938",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13607863.2026.2733938",
+          "quality": "peer"
+        },
+        {
+          "label": "ScienceAlert (26 Nov 2026)",
+          "url": "https://www.sciencealert.com/chronic-loneliness-linked-to-38-higher-dementia-risk-but-occasional-loneliness-isnt-study-finds",
+          "quality": "secondary"
+        },
+        {
+          "label": "Euronews via Yahoo News (21 Nov 2026)",
+          "url": "https://ca.news.yahoo.com/chronic-loneliness-linked-higher-dementia-073045634.html",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-slam-real-world-mri-across-brain-disorders",
+      "section": "research",
+      "topics": [
+        "assessment",
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-25",
+      "added": "2026-11-30",
+      "source": "Nature Progress Brain Health",
+      "type": "Cross-sectional study (routine clinical data)",
+      "title": "Routine clinical MRI across 11,202 South London patients: Alzheimer's hippocampal effects smaller than in ADNI and no clear diagnostic clustering",
+      "summary": "In routinely acquired MRI linked to South London and Maudsley mental health records, Alzheimer's disease showed moderate hippocampal volume reductions, vascular dementia the largest white-matter hyperintensity effects, and imaging measures did not separate into clear diagnostic clusters.",
+      "design": "Cross-sectional analysis of 14,896 routine T1/T2 scans from 13,389 people (11,202 with usable segmentation; SLaM, 2008–2022) linked to coded diagnoses, using SynthSeg+ and WMH-SynthSeg; each diagnostic group was compared with help-seeking patients with no diagnosis (Cohen's d, FDR correction, hierarchical clustering, PCA).",
+      "points": [
+        "Mean age 56.9 years (SD 21.7); largest groups were Alzheimer's disease (n = 2,389), MCI (n = 1,045), schizophrenia (n = 743) and bipolar disorder (n = 409).",
+        "Alzheimer's disease: hippocampal reductions d ≈ −0.62 (left) and −0.66 (right), lateral ventricles d ≈ 0.44; the authors report these effects were generally smaller than in ADNI.",
+        "White-matter hyperintensities were larger in dementias and psychotic disorders, largest in vascular dementia (d up to 1.07); depressive episode and recurrent depression showed no significant volumetric effects after FDR correction.",
+        "Hierarchical clustering found no clear diagnostic structure (best silhouette score 0.15); the first two principal components explained 31.1% of variance."
+      ],
+      "caveats": [
+        "Authors' limitations: no healthy control group; scan indications, severity, duration, comorbidity and medication unavailable; diagnoses from structured codes only.",
+        "Cross-sectional; about 2% of data lost at linkage and 22.8% of scans lacked usable segmentation; 96% of scans at 1.5 T.",
+        "No cognitive test data were analysed; the comparison group was help-seeking patients without a diagnosis."
+      ],
+      "links": [
+        {
+          "label": "Belessiotis-Richards et al., Nature Progress Brain Health (25 Nov 2026), DOI 10.1038/s44559-026-00002-y",
+          "url": "https://link.springer.com/article/10.1038/s44559-026-00002-y",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-glioma-resection-hemisphere-moca",
+      "section": "research",
+      "topics": [
+        "neuro-conditions"
+      ],
+      "kind": "study",
+      "date": "2026-11-25",
+      "added": "2026-11-30",
+      "source": "Neurosurgical Review",
+      "type": "Retrospective cohort study",
+      "title": "Glioma resection: MoCA scores improved by two months overall, with persistently lower scores after left temporal resection",
+      "summary": "In 189 adults undergoing craniotomy for supratentorial glioma, mean MoCA-J rose from 23.8 before surgery to 25.2 at two months; left-hemisphere patients scored lower than right at every time point, most clearly for temporal tumours.",
+      "design": "Retrospective single-centre study (Tokyo, Dec 2021–Oct 2024) of 189 patients with supratentorial glioma (86 left, 103 right; 32 awake craniotomies) assessed with the Japanese MoCA preoperatively, at 1 week and at 2 months (alternate versions), plus FIM at 2 months.",
+      "points": [
+        "MoCA-J (all patients): 23.8 preoperatively, 23.5 at 1 week (n.s.), 25.2 at 2 months (p < .0001 v. preoperative).",
+        "Right-hemisphere scores exceeded left at all three time points (p = .0067, .0001, .0019); left 22.6 → 21.8 → 24.3, right 24.8 → 24.9 → 26.1.",
+        "Left temporal tumours had lower scores than right at each time point (p = .021, .028, .004); exploratory subscale analyses flagged lower memory at 2 months (p = .012).",
+        "Left awake craniotomy showed a transient drop (25.5 → 21.4) with recovery by 2 months (25.8); only 5 right-hemisphere awake cases.",
+        "Home discharge: 95.3% (left) v. 86.4% (right); higher FIM motor scores were associated with home discharge (p < .0001)."
+      ],
+      "caveats": [
+        "Authors' limitations: retrospective single-centre design; awake surgery chosen clinically (selection bias, no propensity matching); extent of resection, tumour volume, steroids, antiseizure medication and adjuvant therapy not adjusted for.",
+        "Exploratory subgroup and subscale analyses without multiplicity correction; follow-up limited to 2 months.",
+        "Cognition measured only with a screening instrument (MoCA-J), which the authors note may miss right-hemisphere functions such as social cognition; severe aphasia and impaired consciousness excluded."
+      ],
+      "links": [
+        {
+          "label": "Kakuta et al., Neurosurgical Review (25 Nov 2026), DOI 10.1007/s10143-026-04610-5",
+          "url": "https://link.springer.com/article/10.1007/s10143-026-04610-5",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-pd-sai-basal-forebrain-cognition",
+      "section": "research",
+      "topics": [
+        "neuro-conditions",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "source": "Brain",
+      "type": "Cross-sectional study",
+      "title": "Parkinson's disease: reduced short-latency afferent inhibition tracks cognitive stage, partly via cholinergic basal forebrain volume",
+      "summary": "In 119 people with Parkinson's disease, short-latency afferent inhibition (SAI) on TMS was lowest in PD dementia and was associated with poorer PD-CRS scores, particularly posterior-cortical scores; posterior basal forebrain volume accounted for about 42% of the SAI–total cognition association.",
+      "design": "Single-centre cross-sectional study (Seville, 2019–2023) of 119 people with PD and 32 healthy controls combining TMS-derived SAI, 3T MRI volumetry of the cholinergic basal forebrain and substantia nigra free-water, and the Parkinson's Disease Cognitive Rating Scale (PD-CRS); PD-CRS classified 58 as cognitively normal, 28 as PD-MCI and 33 as PD dementia.",
+      "points": [
+        "SAI was reduced in PD v. controls at the N20 interval (adjusted β = +0.127, p = .011) but not at N20 + 7 ms (p = .79).",
+        "PD dementia had lower SAI than cognitively normal PD (p < .001); PDD v. PD-MCI was marginal (Holm p = .051) and PD-MCI v. cognitively normal PD was not significant.",
+        "SAI was associated with PD-CRS total (β = −0.19, p = .013) and posterior-cortical score (β = −0.44, p < .001), but not with the fronto-subcortical score (p = .103).",
+        "SAI was associated with anterior and posterior basal forebrain volume (β = −0.39, p = .001 and p < .001) but not with nigral free-water (p = .395).",
+        "Posterior basal forebrain volume mediated about 42% of the SAI–total cognition association (indirect β = −0.071, 95% CI −0.158 to −0.013) and about 15% for posterior-cortical scores."
+      ],
+      "caveats": [
+        "Authors' limitations: cross-sectional, so direction cannot be established, and a common-cause model (basal forebrain degeneration driving both SAI and cognition) fits equally well.",
+        "SAI is not a specific cholinergic measure; GABAergic and pedunculopontine influences were not accounted for; single-shell diffusion limited the nigral free-water comparison.",
+        "Patients were tested on usual dopaminergic medication; only the left hemisphere was stimulated; amyloid and other co-pathology not measured. Cognitive classification used a single screening-level scale (PD-CRS)."
+      ],
+      "links": [
+        {
+          "label": "Martín-Rodríguez et al., Brain advance article (26 Nov 2026), DOI 10.1093/brain/awag281",
+          "url": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag281/9121792",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-adore-oral-edaravone-lancet-neurol",
+      "section": "mnd",
+      "also": [
+        "research"
+      ],
+      "topics": [
+        "trials"
+      ],
+      "kind": "trial",
+      "date": "2026-11-24",
+      "added": "2026-11-30",
+      "source": "Ferrer (press release); The Lancet Neurology",
+      "type": "Trial results published",
+      "title": "ADORE phase 3: once-daily oral edaravone (FNP122) did not slow ALSFRS-R decline at 48 weeks; results published in The Lancet Neurology",
+      "summary": "Ferrer announced that results of ADORE, a European phase 3 trial of once-daily oral edaravone (FNP122, 100 mg) in ALS, have been published in The Lancet Neurology; the trial did not meet its primary endpoint.",
+      "points": [
+        "Multicentre, double-blind, randomised, placebo-controlled trial at 37 hospitals in 12 countries, including the UK; 313 randomised, 302 analysed (NCT05178810).",
+        "Primary endpoint: change in ALSFRS-R total score at week 48; no statistically significant difference between FNP122 and placebo.",
+        "Treatment-emergent adverse events were similar between groups; no deaths were considered related to study treatment.",
+        "Ferrer's earlier topline report described 2:1 randomisation over 48 weeks, no CAFS benefit at 48 and 72 weeks in an undefined subgroup, and closure of the ADOREXT open-label extension for lack of efficacy.",
+        "The Lancet Neurology carries an accompanying commentary by Suma Babu (Healey & AMG Center, Mass General Brigham) on ADORE and the edaravone debate."
+      ],
+      "caveats": [
+        "The Lancet Neurology trial paper itself was not read; effect sizes, confidence intervals and p-values were not given in the company material read.",
+        "Company press release; Ferrer sponsored the trial. The authors name follow-up duration, sample size and inclusion criteria as considerations for future ALS trials (per the release).",
+        "Edaravone is not approved by EU or UK regulators (per the release)."
+      ],
+      "links": [
+        {
+          "label": "Ferrer press release via BioSpace (24 Nov 2026)",
+          "url": "https://www.biospace.com/press-releases/phase-iii-adore-study-results-published-in-the-lancet-neurology-contributing-new-evidence-to-als-research",
+          "quality": "company"
+        },
+        {
+          "label": "Ferrer: top-line results from phase III ADORE",
+          "url": "https://ferrer.com/en/results-study-ADORE-ALS",
+          "quality": "company"
+        },
+        {
+          "label": "PubMed: Babu S. The ADORE trial results and the ongoing edaravone debate. Lancet Neurol 2026;25(12):1054–55",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051170",
+          "quality": "peer"
+        },
+        {
+          "label": "2 Minute Medicine (25 Nov 2026)",
+          "url": "https://www.2minutemedicine.com/in-phase-3-adore-results-oral-edaravone-did-not-improve-functional-decline-in-amyotrophic-lateral-sclerosis/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-primec-neuralight-eye-movement-biomarkers",
+      "section": "mnd",
+      "topics": [
+        "trials"
+      ],
+      "kind": "trial",
+      "date": "2026-11-25",
+      "added": "2026-11-30",
+      "source": "NeuraLight (press release)",
+      "type": "Exploratory biomarker analysis",
+      "tracker": "primec",
+      "title": "PrimeC: exploratory eye-movement biomarker analysis of a 36-person PARADIGM sub-cohort reported by NeuraLight",
+      "summary": "NeuraLight reported that its AI-derived brain-function biomarkers, based on eye-movement measurements, separated PrimeC from placebo in a sub-cohort of NeuroSense's phase 2b PARADIGM trial.",
+      "points": [
+        "Sub-cohort of 36 people with ALS; per-arm numbers not given.",
+        "At six months of the double-blind, placebo-controlled phase, the release reports an '85% effect size' (not defined), p = 0.04; separation is described as widening during the open-label extension.",
+        "Specific oculometric measures and any correlation with ALSFRS-R were not reported.",
+        "NeuroSense's chief executive described the findings as exploratory and requiring confirmation."
+      ],
+      "caveats": [
+        "Press release from the biomarker company; not peer reviewed or presented at a meeting according to the release.",
+        "Small post hoc sub-cohort and a short double-blind period, as noted in the release."
+      ],
+      "links": [
+        {
+          "label": "NeuraLight press release via BioSpace (25 Nov 2026)",
+          "url": "https://www.biospace.com/press-releases/neuralights-precision-brain-function-biomarkers-detect-statistically-significant-treatment-effect-in-neurosenses-phase-2b-als-clinical-trial",
+          "quality": "company"
+        },
+        {
+          "label": "NeuraLight press release via StockTitan (25 Nov 2026)",
+          "url": "https://www.stocktitan.net/news/NRSN/neura-light-s-precision-brain-function-biomarkers-detect-vsieq07k16w3.html",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-neuralink-link-pivotal-fda",
+      "section": "mnd",
+      "topics": [
+        "trials"
+      ],
+      "kind": "news",
+      "date": "2026-11-25",
+      "added": "2026-11-30",
+      "source": "Neuralink",
+      "type": "Regulatory clearance (device)",
+      "title": "FDA approves Neuralink's LINK pivotal study of an implanted brain–computer interface in people with severe paralysis from ALS",
+      "summary": "Neuralink announced FDA approval to launch the LINK Pivotal Study, its first pivotal trial of the implanted brain–computer interface, in people with severe paralysis due to ALS.",
+      "points": [
+        "The study will assess safety and effectiveness, including the ability to control digital devices by thought, with a focus on functional independence; long-term safety will be assessed across multiple clinical sites.",
+        "Sample size, sites, duration and eligibility criteria were not given.",
+        "Neuralink reports more than 30 people implanted so far in early feasibility studies in the US, Canada and the UK."
+      ],
+      "caveats": [
+        "Company announcement; the type of FDA authorisation was not specified. The pivotal study is in the US; no UK pivotal arm was mentioned."
+      ],
+      "links": [
+        {
+          "label": "Neuralink: FDA approval to launch LINK Pivotal Study (25 Nov 2026)",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "quality": "company"
+        },
+        {
+          "label": "Engadget (26 Nov 2026)",
+          "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-mn5df-catalyst-awards",
+      "section": "mnd",
+      "topics": [
+        "science"
+      ],
+      "kind": "news",
+      "date": "2026-11-25",
+      "added": "2026-11-30",
+      "source": "My Name'5 Doddie Foundation",
+      "type": "Research funding",
+      "title": "My Name'5 Doddie Foundation funds five UK Catalyst Awards (£453k), including blood TDP-43 and muscle tests for diagnosis",
+      "summary": "The My Name'5 Doddie Foundation announced five 2026 Catalyst Awards totalling £452,970 for early-stage UK MND research, starting at the end of 2026.",
+      "points": [
+        "Newcastle (Devine, Russell): energy-production failure in MND, £98,405.",
+        "Oxford (Gohil): brain-activity biomarkers, £95,603. Dundee (Mehta, Farnaby): targeting mTOR in the CNS, £99,832.",
+        "Edinburgh (Saleeb, Horrocks): single-vesicle TDP-43 blood test for earlier detection, £91,797.",
+        "Loughborough (Škarabot, Brownbill): non-invasive muscle test for diagnosis and monitoring, £67,332."
+      ],
+      "caveats": [
+        "Funding announcement; no results. None of the five projects addresses cognition or behaviour."
+      ],
+      "links": [
+        {
+          "label": "My Name'5 Doddie Foundation: 2026 Catalyst Awards (25 Nov 2026)",
+          "url": "https://www.myname5doddie.co.uk/news-and-stories/our-2026-catalyst-awards/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-tdp43-neurodegenerative-spectrum-review",
+      "section": "mnd",
+      "also": [
+        "research"
+      ],
+      "topics": [
+        "science",
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "source": "Acta Neuropathologica",
+      "type": "Narrative review",
+      "title": "Mayo Clinic review proposes a framework for classifying TDP-43 pathology across neurodegenerative diseases beyond ALS and FTLD",
+      "summary": "An open-access review in Acta Neuropathologica distinguishes disease-defining, age-related and disease-associated TDP-43 pathology and proposes a framework for interpreting it as a primary driver, an age-related change consistent with LATE-NC, a disease-specific mechanism, or a co-pathology of uncertain significance.",
+      "design": "Narrative review (Wang, Ball, Bartfield, Reeves, Dickson, Prudencio; Mayo Clinic Jacksonville) covering prevalence, anatomical distribution, morphology and molecular consequences of TDP-43 pathology, and its interactions with tau, amyloid-β and α-synuclein.",
+      "points": [
+        "Separates disease-defining, age-related and disease-associated forms of TDP-43 pathology across neurodegenerative disorders.",
+        "Covers both loss of nuclear TDP-43 function and cytoplasmic toxicity as mechanisms.",
+        "Proposes a four-way interpretive framework: primary driver, age-related (LATE-NC-consistent) change, disease-specific mechanism, or co-pathology of uncertain significance.",
+        "Research priorities named by the authors: region- and subtype-specific studies, functional biomarkers and targeted therapies."
+      ],
+      "caveats": [
+        "Narrative review, not a systematic review; no new data.",
+        "Only the abstract and front matter were read; the main text and any limitations were not read."
+      ],
+      "links": [
+        {
+          "label": "Wang, … Prudencio, Acta Neuropathologica 2026;152:72 (published 27 Nov 2026), DOI 10.1007/s00401-026-03119-x — PMC full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814960",
+          "quality": "peer"
+        },
+        {
+          "label": "Acta Neuropathologica article page",
+          "url": "https://link.springer.com/article/10.1007/s00401-026-03119-x",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-ignite-app-genetic-ftd-genfi",
+      "section": "mnd",
+      "also": [
+        "research"
+      ],
+      "topics": [
+        "cognition",
+        "assessment",
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-29",
+      "added": "2026-11-30",
+      "source": "Alzheimer's Research & Therapy",
+      "type": "Cross-sectional cohort study (GENFI)",
+      "title": "iPad-based Ignite app detected cognitive change across stages of genetic FTD, with the earliest and broadest deficits in C9orf72 carriers",
+      "summary": "In 569 GENFI participants, the Ignite tablet battery detected impairment in all six domains in symptomatic carriers of C9orf72, MAPT or GRN variants, and discriminated prodromal carriers from non-carriers slightly better than the standard GENFI neuropsychological battery.",
+      "design": "Cross-sectional analysis of 569 GENFI participants (200 healthy non-carriers; 369 carriers staged by CDR plus NACC-FTLD global score: 190 asymptomatic, 110 prodromal, 27 mildly and 42 moderately/severely symptomatic) who completed Ignite at an annual visit alongside clinical assessment and the standard battery; normative z-scores and domain composites, regressions adjusted for age, sex and education, and ROC comparison with the standard battery.",
+      "points": [
+        "Symptomatic carriers (CDR 1 and ≥2) were impaired relative to non-carriers in all six Ignite domains (p < 0.001); prodromal carriers (CDR 0.5) in every domain except social cognition.",
+        "Asymptomatic carriers (CDR 0) scored lower on executive function, social cognition and calculation (p < 0.05).",
+        "By gene: C9orf72 carriers showed the earliest and broadest deficits; MAPT carriers were most affected in semantic knowledge and social cognition; GRN carriers in executive function and processing speed, mainly when symptomatic.",
+        "Symptomatic vs non-carriers: AUC 0.91–0.92 for Ignite vs 0.89–0.93 for the GENFI battery. Prodromal stage: 0.58–0.70 vs 0.55–0.64, with Ignite higher in every domain.",
+        "The authors propose Ignite as a scalable remote outcome measure for FTD trials."
+      ],
+      "caveats": [
+        "Cross-sectional; small symptomatic subgroups (27 and 42).",
+        "Per-gene sample sizes and any ALS/MND diagnoses among carriers were not stated on the pages read; relevance to ALS rests on the C9orf72 subgroup.",
+        "Prodromal-stage AUCs were modest for both Ignite and standard neuropsychology.",
+        "Read from the journal's early-access page (abstract, dates) and the Research Square preprint record; no limitations section was available to read."
+      ],
+      "links": [
+        {
+          "label": "Convery, … Rohrer, Alzheimer's Research & Therapy (published 29 Nov 2026), DOI 10.1186/s13195-026-02267-2",
+          "url": "https://link.springer.com/article/10.1186/s13195-026-02267-2",
+          "quality": "peer"
+        },
+        {
+          "label": "Research Square preprint record rs-10304180 (submission and review timeline)",
+          "url": "https://www.researchsquare.com/article/rs-10304180/v1",
+          "quality": "preprint"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-timms-review-pip-final",
+      "section": "practice",
+      "also": [
+        "mnd"
+      ],
+      "topics": [
+        "abi-policy",
+        "services"
+      ],
+      "kind": "policy",
+      "date": "2026-11-24",
+      "added": "2026-11-30",
+      "source": "Department for Work and Pensions",
+      "type": "Government review",
+      "title": "Timms Review final report finds PIP no longer fit for purpose; government commits to a fast-track route and fewer reviews for lifelong or progressive conditions",
+      "summary": "The DWP published the final report of the Timms Review of Personal Independence Payment, which recommends 15 changes to the current system and a longer-term reformed benefit. The government has accepted two changes immediately and will respond to the rest alongside the Milburn Review, with a White Paper in the new year.",
+      "points": [
+        "The review found PIP no longer fit for purpose: the assessment focuses on what people cannot do rather than needs, barriers and extra costs; awards do not consistently reflect extra costs; and there is little personalised support beyond cash.",
+        "Recommendations for the current system include fewer award reviews for lifelong or degenerative conditions, a revised PIP2 form, and better assessment of fluctuating conditions.",
+        "The proposed longer-term benefit would keep a cash award, add optional services, start everyone with a light-touch gateway and digital profile, and fast-track people with serious, well-evidenced conditions and those receiving end-of-life care.",
+        "The government committed immediately to a fast-track route for severe, well-evidenced conditions (alongside the existing end-of-life route) and to fewer reviews where conditions are lifelong, progressive or unlikely to improve.",
+        "The review was co-chaired by Sir Stephen Timms, Sharon Brennan and Dr Clenton Farquharson and heard from over 40,000 people and organisations."
+      ],
+      "who": "PIP claimants in England and Wales, including people with progressive neurological conditions such as MND and with acquired brain injury, and clinicians who supply evidence for claims.",
+      "dates": [
+        "Final report published 24 November 2026",
+        "Government response promised in the coming weeks; White Paper in the new year (no date given)"
+      ],
+      "caveats": [
+        "Details are from the GOV.UK summary and publication page; the full report was not read. The GOV.UK pages read do not mention cognitive impairment, brain injury or neurological conditions by name.",
+        "Headway (25 Nov) and the BPS (26 Nov) published responses, but those pages could not be read this run."
+      ],
+      "links": [
+        {
+          "label": "GOV.UK — The Timms Review: final report (24 Nov 2026)",
+          "url": "https://www.gov.uk/government/publications/the-timms-review-final-report",
+          "quality": "official"
+        },
+        {
+          "label": "GOV.UK — Timms Review of Personal Independence Payment: what you need to know",
+          "url": "https://www.gov.uk/government/news/timms-review-of-personal-independence-payment-what-you-need-to-know",
+          "quality": "official"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-ewcop-sheffield-ab-hospital-dol",
+      "section": "practice",
+      "topics": [
+        "capacity"
+      ],
+      "kind": "news",
+      "date": "2026-11-28",
+      "added": "2026-11-30",
+      "source": "Court of Protection (via Mental Capacity Law and Policy)",
+      "type": "Court judgment",
+      "title": "Court of Protection: planned caesarean under general anaesthetic in an acute hospital held not to be a deprivation of liberty after AGNI",
+      "summary": "In Sheffield Teaching Hospitals NHS Foundation Trust v AB [2026] EWCOP 66 (T3), a Deputy Tier 3 judge held that the arrangements for a 17-year-old with severe learning disability, autism and visual impairment to undergo a caesarean section, including contingency sedation and restraint, did not amount to a deprivation of liberty. Mental Capacity Law and Policy describes it as the first detailed judicial consideration of deprivation of liberty in hospital since AGNI.",
+      "points": [
+        "Victoria Butler-Cole KC, sitting as a Deputy Tier 3 judge, found no real risk of objective confinement: the measures were transient, light-touch and aimed at safety rather than overriding AB's wishes; restraint was a last resort after sedation.",
+        "Keeping AB in hospital until medically fit was treated as a limited protective restriction; a private room and her mother's presence were reasonable adjustments, not isolation.",
+        "The judge did not assume that the FG checklist endorsed in Ferreira survives AGNI, and considered comparison with treatment given to a person of sound mind not to be part of the Supreme Court's reasoning.",
+        "Consent was not decided in detail; no party suggested AB could consent, and AGNI precludes inferring consent where there is serious doubt.",
+        "The caesarean went ahead without physical restraint; proceedings were left open for four weeks for any welfare application, and s.4B MCA 2005 was noted as a route back to court if post-surgery restrictions differ substantially from the plan."
+      ],
+      "who": "Acute hospital trusts, clinicians and Court of Protection practitioners deciding whether inpatient treatment arrangements for people lacking capacity require authorisation after AGNI.",
+      "dates": [
+        "Commentary published by Mental Capacity Law and Policy on 28 November 2026 (judgment date not confirmed)"
+      ],
+      "caveats": [
+        "Summary is taken from Mental Capacity Law and Policy's commentary; the judgment text itself was not read for this entry and the judgment date was not confirmed.",
+        "AB is 17; the commentator distinguishes HH [2026] EWCOP 35 (T3), where a deprivation of liberty was found for a woman detained under the MHA on s.17 leave with higher-level restraint in her birth plan.",
+        "The commentator suggests deprivation of liberty in acute hospitals may now be the exception, arising mainly where the MHA is engaged, the hospital is a proxy care placement, or treatment is exceptionally intensive; this is commentary, not part of the judgment.",
+        "The judgment was not located on BAILII or the National Archives during this run."
+      ],
+      "tracker": "dol-lps",
+      "links": [
+        {
+          "label": "Mental Capacity Law and Policy — Deprivation of liberty in hospital after AGNI: the first detailed judicial consideration (28 Nov 2026)",
+          "url": "https://www.mentalcapacitylawandpolicy.org.uk/deprivation-of-liberty-in-hospital-after-agni-the-first-detailed-judicial-consideration/",
+          "quality": "secondary"
+        }
+      ]
+    },
     {
       "id": "2026-11-16-ptau217-absolute-risk-mcsa-adni",
       "section": "research",
