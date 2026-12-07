@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T07:00:21Z",
-  "next_update": "2026-12-07",
+  "generated_at": "2026-12-07T06:56:24Z",
+  "next_update": "2026-12-14",
   "about": "A personal tracker of clinical neuropsychology research and UK practice developments, with a dedicated section on motor neurone disease. Each item is a neutral summary of a published study or public document: for research, the design, findings and stated limitations; for policy, what it says, who it affects and when. Every item links to its source.",
   "coverage_note": "Seed edition covering publications up to 26 October 2026, weighted to the preceding three months. Updated every Monday.",
   "ahead_blurb": "Conferences, decision dates, deadlines and expected trial readouts across all three sections.",
@@ -105,7 +105,7 @@
       "name": "Archives of Clinical Neuropsychology",
       "section": "research",
       "url": "https://academic.oup.com/acn/issue",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "jins",
@@ -147,7 +147,7 @@
       "name": "Alzheimer's Research UK — news",
       "section": "research",
       "url": "https://www.alzheimersresearchuk.org/about-us/latest/news/",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "ukri",
@@ -168,7 +168,7 @@
       "name": "NICE — guidance in development",
       "section": "practice",
       "url": "https://www.nice.org.uk/guidance/inprogress",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "parliament",
@@ -182,7 +182,7 @@
       "name": "British Psychological Society — news",
       "section": "practice",
       "url": "https://www.bps.org.uk/news",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "hcpc",
@@ -217,21 +217,21 @@
       "name": "MND Association — research news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/research/latest-news",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "mnda-news",
       "name": "MND Association — latest news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/media/latest-news",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "mnd-smart",
       "name": "MND-SMART",
       "section": "mnd",
       "url": "https://mnd-smart.org/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "experts-als",
@@ -349,13 +349,19 @@
           "approx": true
         },
         {
+          "date": "2026-12-04",
+          "label": "Newcastle Upon Tyne Hospitals v BE [2026] EWCOP 70: caesarean authorised with graduated restraint plan; DoL analysed stage by stage (reported 4 Dec)",
+          "done": true,
+          "approx": true
+        },
+        {
           "date": "2026-12",
           "label": "Revised NHS England MCA/DoLS training materials due",
           "done": false,
           "approx": true
         }
       ],
-      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 30 November 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026.",
+      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 7 December 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026. Recent Court of Protection decisions continue to apply the post-AGNI approach case by case (e.g. [2026] EWCOP 70, reported 4 December).",
       "bodies": [
         "UK Supreme Court",
         "DHSC",
@@ -396,9 +402,14 @@
           "label": "Mental Capacity Law and Policy — DoL in hospital after AGNI: [2026] EWCOP 66 (28 Nov 2026)",
           "url": "https://www.mentalcapacitylawandpolicy.org.uk/deprivation-of-liberty-in-hospital-after-agni-the-first-detailed-judicial-consideration/",
           "quality": "secondary"
+        },
+        {
+          "label": "Solicitors Journal — Newcastle Upon Tyne Hospitals v BE [2026] EWCOP 70 (4 Dec 2026)",
+          "url": "https://www.solicitorsjournal.com/sjarticle/newcastle-upon-tyne-hospitals-v-be-court-of-protection-authorises-caesarean-with-graduated-restraint-plan",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "amyloid-mabs",
@@ -460,7 +471,7 @@
           "done": true
         }
       ],
-      "next": "No committee date or decision deadline has been set. As of 30 November 2026 the NICE pages for lecanemab (ID4043) and donanemab (ID6222) still show expected publication 'TBC', and this feed found no confirmed new reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access.",
+      "next": "No committee date or decision deadline has been set. As of 30 November 2026 the NICE pages for lecanemab (ID4043) and donanemab (ID6222) still show expected publication 'TBC', and this feed found no confirmed new reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "NICE",
         "NHS England",
@@ -499,7 +510,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "dementia-diagnosis",
@@ -559,7 +570,7 @@
           "done": true
         }
       ],
-      "next": "Projects report through UKRI's staged funding; no milestone dates published, and nothing new found as of 30 November 2026.",
+      "next": "Projects report through UKRI's staged funding; no milestone dates published, and nothing new found as of 7 December 2026.",
       "bodies": [
         "UKRI",
         "DHSC",
@@ -602,7 +613,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "abi-plan",
@@ -640,7 +651,7 @@
           "done": true
         }
       ],
-      "next": "No date announced; no publication found as of 30 November 2026.",
+      "next": "No date announced; no publication found as of 7 December 2026.",
       "bodies": [
         "DHSC"
       ],
@@ -661,7 +672,7 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "assisted-dying",
@@ -713,7 +724,7 @@
           "done": true
         }
       ],
-      "next": "Any further attempt would need a new private member's bill; no new bill or parliamentary stage for England and Wales found as of 30 November 2026. Nation.Cymru reported on 29 November 2026 a letter from Labour MPs and peers asking the Prime Minister to make time for a further Commons vote; Downing Street said any change in the law is for Parliament.",
+      "next": "Any further attempt would need a new private member's bill; no new bill or parliamentary stage for England and Wales found as of 7 December 2026. Nation.Cymru reported on 29 November 2026 a letter from Labour MPs and peers asking the Prime Minister to make time for a further Commons vote; Downing Street said any change in the law is for Parliament.",
       "bodies": [
         "House of Commons",
         "House of Lords"
@@ -740,7 +751,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "tofersen",
@@ -804,7 +815,7 @@
           "approx": true
         }
       ],
-      "next": "Biogen has been asked for further analyses. As of 30 November 2026 NICE's project page shows no draft guidance, consultation dates or second committee date, and still lists 17 March 2027 as the expected publication date. A UK news aggregator on 28 November reported the draft guidance as open to consultation; this could not be confirmed on a NICE or MND Association page.",
+      "next": "Biogen has been asked for further analyses. As of 30 November 2026 NICE's project page shows no draft guidance, consultation dates or second committee date, and still lists 17 March 2027 as the expected publication date. A UK news aggregator on 28 November reported the draft guidance as open to consultation; this could not be confirmed on a NICE or MND Association page. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "Biogen",
         "MHRA",
@@ -847,7 +858,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "ulefnersen",
@@ -886,7 +897,7 @@
           "approx": true
         }
       ],
-      "next": "Ionis lists the US submission for 2027; no filing, conference presentation or publication of full FUSION data announced as of 30 November 2026.",
+      "next": "Ionis lists the US submission for 2027; no filing, conference presentation or publication of full FUSION data announced as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "Ionis",
         "Otsuka",
@@ -909,7 +920,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "experts-als",
@@ -948,7 +959,7 @@
           "approx": true
         }
       ],
-      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (232 consented, 183 randomised), with no new announcement found as of 30 November 2026. CervoMed expects first neflamapimod dosing in Q1 2027.",
+      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (232 consented, 183 randomised), with no new announcement found as of 30 November 2026. CervoMed expects first neflamapimod dosing in Q1 2027. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "UK MND Research Institute",
         "NIHR",
@@ -986,7 +997,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "mnd-smart",
@@ -1034,7 +1045,7 @@
           "approx": true
         }
       ],
-      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). No new MND-SMART announcement found as of 30 November 2026.",
+      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). No new MND-SMART announcement found as of 7 December 2026.",
       "bodies": [
         "University of Edinburgh",
         "MND Association"
@@ -1066,7 +1077,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "combat-als",
@@ -1103,7 +1114,7 @@
           "approx": true
         }
       ],
-      "next": "Topline results expected by the end of 2026. No readout found as of 30 November 2026: the latest MediciNova news found is the 12 October 2026 shareholder update, which said MN-166 ALS topline results were nearing.",
+      "next": "Topline results expected by the end of 2026. No readout found as of 7 December 2026: the latest MediciNova release found was a 1 December notice of participation in an investor conference; the 12 October 2026 shareholder update said MN-166 ALS topline results were nearing.",
       "bodies": [
         "MediciNova"
       ],
@@ -1134,7 +1145,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "ap-101",
@@ -1166,7 +1177,7 @@
           "approx": true
         }
       ],
-      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. AL-S Pharma's news page shows nothing after 26 October 2026 as of 30 November 2026.",
+      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. AL-S Pharma's news page shows nothing after 26 October 2026 as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "AL-S Pharma"
       ],
@@ -1182,7 +1193,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "primec",
@@ -1238,7 +1249,7 @@
           "approx": true
         }
       ],
-      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given (as of 30 November 2026).",
+      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given (as of 30 November 2026). No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "NeuroSense"
       ],
@@ -1269,7 +1280,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "trcn-1023",
@@ -1304,7 +1315,7 @@
           "approx": true
         }
       ],
-      "next": "Further enrolment in FUNCTION ALS; no results date announced (no new announcement found as of 30 November 2026).",
+      "next": "Further enrolment in FUNCTION ALS; no results date announced (no new announcement found as of 30 November 2026). No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "Trace Neuroscience"
       ],
@@ -1335,7 +1346,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     },
     {
       "id": "pridopidine",
@@ -1376,7 +1387,7 @@
           "approx": true
         }
       ],
-      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 30 November 2026.",
+      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
       "bodies": [
         "Prilenia",
         "Ferrer"
@@ -1393,10 +1404,423 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-07"
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-24-als-memory-impairment-ecas-brain-comms",
+      "section": "mnd",
+      "also": [
+        "research"
+      ],
+      "topics": [
+        "cognition",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-24",
+      "added": "2026-12-07",
+      "source": "Brain Communications",
+      "type": "Multicentre retrospective cross-sectional study",
+      "title": "ECAS memory deficits in non-demented ALS were often not accompanied by executive dysfunction, in an Italian multicentre sample of 808",
+      "summary": "In 808 non-demented people with ALS from three Italian centres, abnormal ECAS memory scores (most often retention) were more frequent than in healthy controls, and around half of those with a memory deficit had no co-occurring executive dysfunction; the authors conclude memory impairment is not generally tied to executive dysfunction in ALS.",
+      "design": "Retrospective, cross-sectional study of 808 non-demented ALS patients and healthy controls (341 in the abstract, 344 in the methods), with 714 patients having complete memory data; ECAS memory subtests (immediate recall, retention, recognition), ECAS Carer Interview, ALSFRS-R, King's staging and progression rate; controls screened with the MoCA.",
+      "points": [
+        "Below-cut-off rates in patients: immediate recall 5.6% (n = 45), retention 19.2% (n = 155), recognition 11.4% (n = 92); patients were more likely than controls to be impaired on each subtest (P ≤ 0.002).",
+        "Lower ECAS-Executive scores predicted abnormal immediate recall (OR 1.13, 95% CI 1.08–1.20, P < 0.001); no other predictor survived Bonferroni correction (adjusted α = 0.004).",
+        "Among patients with a memory deficit, co-occurring executive dysfunction was present in 58% (immediate recall), 48% (retention) and 51% (recognition)."
+      ],
+      "caveats": [
+        "Authors' stated limitations: retrospective cross-sectional design; memory assessed with a screening tool rather than second-level measures; no neuroimaging or longitudinal memory data; fewer controls than patients, with a ceiling effect (<5% abnormal); missing data handled by pairwise exclusion.",
+        "Genetic testing followed no uniform protocol across three centres over seven years; inter-rater reliability not collected; results depend on the single definition of executive dysfunction used.",
+        "Published online 24 November 2026, shortly before this run's cut-off; not previously in the feed."
+      ],
+      "links": [
+        {
+          "label": "Poletti, Aiello, Consonni et al. The nature of memory impairment in amyotrophic lateral sclerosis. Brain Communications 2026;8(6):fcag458",
+          "url": "https://academic.oup.com/braincomms/article/8/6/fcag458/9121363",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-atad3a-tdp43-feedback-loop-neuron",
+      "section": "mnd",
+      "topics": [
+        "science"
+      ],
+      "kind": "study",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "source": "Neuron (via Case Western Reserve University)",
+      "type": "Preclinical study (mouse models, human motor neurons, post-mortem tissue)",
+      "title": "TDP-43 aggregation and loss of mitochondrial protein ATAD3A reinforce each other in ALS models; restoring ATAD3A reduced TDP-43 clumping in mice and cells",
+      "summary": "A Case Western Reserve University team reports in Neuron that TDP-43 dysfunction and loss of the mitochondrial protein ATAD3A form a self-amplifying loop in ALS models, and that restoring ATAD3A by gene delivery reduced TDP-43 aggregation and inflammation and improved movement and survival in mice.",
+      "design": "Preclinical study led by Xin Qi using ALS mouse models (strain not specified in the reports), lab-grown human motor neurons (including TARDBP-mutant cells) and post-mortem tissue from people with sporadic ALS; ATAD3A was restored by gene delivery.",
+      "points": [
+        "ATAD3A levels were reduced in ALS samples and mouse models, linked to TDP-43 aggregation, mitochondrial damage and inflammation.",
+        "Low ATAD3A was associated with leakage of mitochondrial DNA, which triggered inflammation and further TDP-43 clumping.",
+        "Restoring ATAD3A preserved mitochondria, stopped mitochondrial DNA leakage, reduced inflammation and TDP-43 clumping, protected neurons, and improved movement and survival in mice.",
+        "The same pattern was reported in sporadic ALS tissue, not only in inherited forms."
+      ],
+      "caveats": [
+        "Findings are from a university press release and news reports; the paper itself was not read and no sample sizes, effect sizes or statistics were available in the material read.",
+        "Preclinical only; the authors describe ATAD3A as a possible treatment target, and the lab is working towards small-molecule and gene-therapy approaches (per the release).",
+        "Paper: Wang R et al., 'TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis', Neuron, DOI 10.1016/j.neuron.2026.11.002 (as given by News-Medical)."
+      ],
+      "links": [
+        {
+          "label": "Case Western Reserve University news (2 Dec 2026)",
+          "url": "https://case.edu/news/researchers-identify-what-may-drive-nerve-cell-loss-als-and-way-interrupt-it",
+          "quality": "secondary"
+        },
+        {
+          "label": "News-Medical (2 Dec 2026)",
+          "url": "https://www.news-medical.net/news/20261202/Restoring-single-protein-stops-vicious-nerve-cell-damage-in-ALS.aspx",
+          "quality": "secondary"
+        },
+        {
+          "label": "ALS News Today (4 Dec 2026)",
+          "url": "https://alsnewstoday.com/news/restoring-protein-breaks-damaging-loop-als-mouse-models/",
+          "quality": "lower"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-mnd-association-scotland-services",
+      "section": "mnd",
+      "topics": [
+        "services"
+      ],
+      "kind": "news",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "source": "Third Force News",
+      "type": "Charity services",
+      "title": "MND Association registers with the Scottish charity regulator and will start services in Scotland from January 2027, despite MND Scotland's opposition",
+      "summary": "The MND Association has completed registration with OSCR and will begin delivering services in Scotland from January, starting with financial grants and its MND Connect helpline; MND Scotland had opposed the move.",
+      "points": [
+        "Initial focus is financial help: grants of up to £4,000 for people with MND in Scotland, matching support in England, Wales and Northern Ireland; details of how to apply are to be confirmed at the start of 2027.",
+        "People in Scotland will also have access to the MND Connect helpline for emotional support and advice on financial support.",
+        "Association members backed the expansion at the September 2026 AGM; longer-term plans for services and policy work in Scotland will be developed over the coming months.",
+        "MND Scotland had warned the move would dismantle a 45-year partnership; it now says it is engaging constructively with the Association."
+      ],
+      "caveats": [
+        "Based on a Third Force News report; an MND Association or MND Scotland statement could not be read this run (Third Sector's report of the same registration could not be fetched)."
+      ],
+      "links": [
+        {
+          "label": "Third Force News — MND Association presses ahead with Scottish expansion (2 Dec 2026)",
+          "url": "https://tfn.scot/news/mnd-association-presses-ahead-with-scottish-expansion",
+          "quality": "secondary"
+        },
+        {
+          "label": "Third Sector — MND Association registers in Scotland despite counterpart's concerns",
+          "url": "https://www.thirdsector.co.uk/mnd-association-registers-scotland-despite-counterparts-concerns/governance/article/1976614",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-ontario-post-stroke-dementia-trends",
+      "section": "research",
+      "topics": [
+        "brain-injury",
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "source": "Neurology",
+      "type": "Population-based matched cohort",
+      "title": "Ontario: post-stroke dementia incidence fell 21.5% between 2002 and 2020, but excess risk relative to matched controls did not change",
+      "summary": "In 153,415 Ontario adults with a first stroke matched to stroke- and dementia-free controls, five-year dementia incidence declined over two decades in both groups, while the stroke-associated excess risk stayed the same; excess risk was highest in the first year.",
+      "design": "Population-based cohort using linked ICES administrative data (Ontario, Canada): adults with first ischaemic stroke or intracerebral haemorrhage, 2002–2020, matched 1:1 on age, sex and vascular health to people without prior stroke or dementia; dementia identified by a validated algorithm (hospital records and dementia-drug prescriptions) over five years.",
+      "points": [
+        "153,415 people with stroke; mean age 69.3 years (SD 13.7); 45.1% female.",
+        "Five-year dementia incidence after stroke fell from 4.04 to 3.17 per 100 person-years (−21.5%, p < 0.001); in controls from 2.03 to 1.57 (−22.7%).",
+        "Difference in trends between stroke and control groups not significant (p for interaction = 0.70).",
+        "Time-varying hazard ratio for dementia (stroke vs control) was 2.29 at one year and 1.37 at five years."
+      ],
+      "caveats": [
+        "The full paper could not be read; figures are from the abstract (via lifescience.net) and the American Academy of Neurology press release (via Newswise/News-Medical). Confidence intervals were not available.",
+        "Limitations reported: residual confounding (no data on education, weight, smoking, vision or hearing, genetics) and possible change in dementia diagnostic practice over time; dementia ascertained from administrative data, not cognitive assessment."
+      ],
+      "links": [
+        {
+          "label": "Neurology (2026), DOI 10.1212/WNL.0000000000218888",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000218888",
+          "quality": "peer"
+        },
+        {
+          "label": "PubMed 43125586",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
+          "quality": "peer"
+        },
+        {
+          "label": "Abstract via lifescience.net",
+          "url": "https://www.lifescience.net/publications/2334308/temporal-trends-in-the-incidence-and-excess-risk-o/",
+          "quality": "lower"
+        },
+        {
+          "label": "AAN press release via Newswise (2 Dec 2026)",
+          "url": "https://www.newswise.com/articles/dementia-rates-fall-after-stroke-but-elevated-risk-persists",
+          "quality": "secondary"
+        },
+        {
+          "label": "News-Medical (2 Dec 2026)",
+          "url": "https://www.news-medical.net/news/20261202/Stroke-survivors-face-persistently-higher-dementia-risk-despite-declining-rates.aspx",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-mgb-lecanemab-real-world-aria",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "source": "Brain",
+      "type": "Retrospective clinical cohort",
+      "title": "Real-world lecanemab at Mass General Brigham: ARIA in 25.2% of 468 patients, symptomatic in 4.7%",
+      "summary": "In 468 people with early Alzheimer's disease treated with lecanemab in routine care at Mass General Brigham, a quarter developed ARIA, mostly mild and asymptomatic; APOE ε4 carriage was associated with both ARIA-H and ARIA-E.",
+      "design": "Retrospective cohort within the Mass General Brigham Alzheimer Therapeutics Program (Massachusetts, USA), September 2023 to November 2025: patients with early AD who completed ≥90 days of lecanemab 10 mg/kg IV fortnightly and had ≥1 surveillance MRI; multivariable hazard models for ARIA risk factors.",
+      "points": [
+        "Any ARIA 25.2% (118/468); ARIA-H 22.4%, ARIA-E 12.2%; 37.3% of ARIA cases had both types. Most ARIA-H (82.8%) was mild; ARIA-E was mild (64.9%) or moderate (33.3%).",
+        "Symptomatic ARIA in 4.7% (22 patients), almost all mild; headache was the commonest symptom.",
+        "ARIA-E resolved in 80.4% (mean 75.6 days); ARIA-H typically persisted, with microhaemorrhages accumulating. Both types were predominantly occipital.",
+        "ARIA-H risk: APOE ε4 carriage (HR 1.95), lower CSF Aβ42, and each additional baseline microhaemorrhage (HR 1.45). ARIA-E risk: APOE ε4 (HR 1.46), higher diastolic BP, serum chloride and sodium."
+      ],
+      "caveats": [
+        "Authors' limitations: retrospective, single tertiary programme (referral bias), predominantly White cohort, some patients early in treatment, amyloid status not uniformly measured, microhaemorrhages counted on GRE rather than SWI, data-driven cut-offs; external validation needed.",
+        "Confidence intervals were not extracted on the page read."
+      ],
+      "links": [
+        {
+          "label": "Rezaii N, … Dickerson BC. Brain (2026), awag267",
+          "url": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag267/9070974",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-adni-plasma-ptau217-trajectories-brain",
+      "section": "research",
+      "topics": [
+        "dementia",
+        "assessment"
+      ],
+      "kind": "study",
+      "date": "2026-11-26",
+      "added": "2026-12-07",
+      "source": "Brain",
+      "type": "Longitudinal cohort (ADNI–FNIH)",
+      "title": "ADNI–FNIH: rising plasma p-tau217 tracks amyloid accumulation early and cognitive decline once amyloid is established",
+      "summary": "Across five plasma p-tau217 assays in 393 ADNI participants followed for a mean 5.4 years, change in p-tau217 was linked to concurrent amyloid accumulation in amyloid-negative people and to cognitive decline in amyloid-positive people.",
+      "design": "Longitudinal analysis of 393 cognitively unimpaired and impaired ADNI–FNIH Biomarkers Consortium participants (mean age 72.7; 49% female; 37% Aβ-PET positive; mean follow-up 5.4 years); linear mixed-effects models of change in 14 plasma assays (p-tau217 on five), Aβ-PET Centiloids and cognition; tau-PET subsample n = 272.",
+      "points": [
+        "Plasma p-tau217 rose over time on all five assays (standardised β 0.06–0.08, P < 0.001); Aβ42/40 was largely stable.",
+        "In Aβ-PET-negative participants, larger p-tau217 increases accompanied Aβ accumulation (β 0.40–0.52); in Aβ-PET-positive participants they were most strongly tied to cognitive decline (β 0.41–0.56).",
+        "p-tau217 change was the largest contributor to variance in cognitive change in longitudinal models (22.2–30.6%); cross-sectionally, cognitive status contributed more.",
+        "In the tau-PET subsample, p-tau217 change related to Aβ accumulation in A−T− and, less strongly, A+T− groups, but not A+T+."
+      ],
+      "caveats": [
+        "Observational cohort; authors' stated limitations and the specific cognitive measures were not available on the abstract page read.",
+        "Published 26 November 2026, before this week's cut-off, but not previously in the feed."
+      ],
+      "links": [
+        {
+          "label": "Yakoub Y, … Pichet Binette A. Brain (2026), awag418",
+          "url": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag418/9133231",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-penn-ad-treatment-priorities-dce",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-11-30",
+      "added": "2026-12-07",
+      "source": "JAMA Network Open",
+      "type": "Mixed-methods preference study",
+      "title": "People with MCI or mild AD dementia and care partners weighted home time and fewer distressing symptoms most heavily in treatment-outcome choices",
+      "summary": "In a discrete choice experiment with 47 patients and 154 care partners from US memory centres, time at home and reduction of distressing symptoms carried the greatest importance weights; brain function received the most points in a separate allocation task.",
+      "design": "Convergent mixed-methods study (October 2023–August 2024): discrete choice experiment on six outcome domains (brain function, distressing symptoms, physical function, home time, caregiver stress, socialisation), a 100-point allocation task and think-aloud qualitative data; 201 of 308 invited (47 patients with MCI or mild dementia due to AD, 154 care partners; 33 dyads).",
+      "points": [
+        "Adjusted DCE importance weights: home time 1.81 (95% CI 1.61–2.00), distressing symptoms 1.72 (1.53–1.91), physical function 1.29 (1.10–1.47), socialisation 1.19 (1.00–1.38), caregiver stress 1.17.",
+        "In point allocation, brain function received 21.4 points (95% CI 19.1–23.7), above the equal-allocation value of 16.7 (P < .001).",
+        "Care partners allocated more points to distressing symptoms than patients (17.2 vs 10.1).",
+        "Point allocation and DCE part-worths correlated moderately (R = 0.42)."
+      ],
+      "caveats": [
+        "Authors' limitations: mostly White, highly educated participants, care partners mostly spouses; binary outcome levels; cognitive demands of the tasks; few participants had received anti-amyloid therapy.",
+        "Patients completed a shorter DCE (six tasks, four of the six attributes) than care partners (eight tasks)."
+      ],
+      "links": [
+        {
+          "label": "Auriemma CL, … Halpern SD. JAMA Netw Open 2026;9(11):e2646358",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857151",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-abi-return-to-work-driving-japan",
+      "section": "research",
+      "topics": [
+        "brain-injury"
+      ],
+      "kind": "study",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "source": "Journal of Occupational Rehabilitation",
+      "type": "Retrospective cohort",
+      "title": "Return to work after acquired brain injury with cognitive impairment: driving resumption, shorter stay and higher cognitive FIM associated with return",
+      "summary": "Of 248 previously employed adults with cognitive impairment after acquired brain injury discharged home from a Japanese convalescent rehabilitation hospital, 68.1% returned to their pre-injury workplace; resuming driving was the strongest associated factor.",
+      "design": "Retrospective observational study of admissions April 2018–March 2023 (1,054 ABI admissions narrowed to 248); multivariable logistic regression of return to paid work at the pre-injury workplace on age group, sex, diagnosis, discharge cognitive and locomotion FIM, length of stay, driving resumption and occupation, with exploratory age interactions.",
+      "points": [
+        "169/248 (68.1%) returned to work.",
+        "Driving resumption: OR 6.59 (95% CI 2.67–16.28), p < 0.001 (abstract).",
+        "Cognitive FIM at discharge OR 1.195 per point (1.072–1.332); length of stay OR 0.986 per day (0.979–0.994); driving-related work OR 0.178 (0.036–0.867) vs desk work (figure).",
+        "Age group was not independently associated with return; age × length-of-stay interaction OR 0.978 (0.963–0.995), p = 0.009."
+      ],
+      "caveats": [
+        "Retrospective single-centre design; associations, not causal effects. Authors describe the age-related findings as exploratory.",
+        "The figure reports a different driving OR (8.40, 3.55–19.89) from the abstract; the reason is not stated on the page read."
+      ],
+      "links": [
+        {
+          "label": "Hatazoe R, … Shoji Y. J Occup Rehabil (2026), DOI 10.1007/s10926-026-10475-8",
+          "url": "https://link.springer.com/article/10.1007/s10926-026-10475-8",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-object-mnemonic-discrimination-tau",
+      "section": "research",
+      "topics": [
+        "assessment",
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-12-06",
+      "added": "2026-12-07",
+      "source": "Alzheimer's Research & Therapy",
+      "type": "Cross-sectional PET study",
+      "title": "Object mnemonic discrimination linked to neocortical tau in cognitively unimpaired older adults",
+      "summary": "In 90 cognitively unimpaired older adults with tau-PET, poorer object (but not scene) mnemonic discrimination was associated with tau in anterior temporal regions, and adding the task to standard assessment improved models of neocortical tauopathy.",
+      "design": "Cross-sectional study (UCLouvain, Belgium) of 90 cognitively unimpaired adults grouped by amyloid status and visual [18F]-MK6240 tau-PET Braak stage (A− Braak 0, 55; A+ Braak 0, 9; A+ Braak 1–3, 16; A+ Braak 4–6, 10); object and scene visual and mnemonic discrimination tasks plus standard neuropsychological assessment.",
+      "points": [
+        "Tau-positive participants, particularly those at Braak ≥4, performed worse on object mnemonic discrimination than tau-negative participants.",
+        "Object mnemonic discrimination for visually similar items was associated with tau in anterior temporal network regions including rhinal cortex, adjusting for age, education and amyloid; scene performance was not related to posterior medial tau.",
+        "For Braak ≥4, the object task's AUC was numerically but not significantly larger than standard assessment; adding it to standard assessment significantly improved model fit."
+      ],
+      "caveats": [
+        "Small sample (10 participants at Braak 4–6), cross-sectional; effect sizes, p-values and AUCs were not on the page read, and no limitations section was visible.",
+        "Early-access version, subject to editing."
+      ],
+      "links": [
+        {
+          "label": "Huyghe L, … Hanseeuw B. Alzheimers Res Ther (2026), DOI 10.1186/s13195-026-02277-0",
+          "url": "https://link.springer.com/article/10.1186/s13195-026-02277-0",
+          "quality": "peer"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-diranersen-celia-week96-ctad",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "trial",
+      "date": "2026-11-18",
+      "added": "2026-12-07",
+      "source": "Biogen (via UCL news, BrightFocus, Fierce Biotech) / CTAD 2026",
+      "type": "Conference data (phase 2)",
+      "title": "Diranersen (tau antisense oligonucleotide) CELIA phase 2: lowest dose showed 38% slower CDR-SB decline vs placebo at week 96",
+      "summary": "Biogen presented two-year data from the phase 2 CELIA trial of intrathecal diranersen in early Alzheimer's disease at CTAD 2026 (Boston, 16–19 November); the 60 mg six-monthly dose showed a larger relative slowing on CDR-SB at week 96 than at week 76.",
+      "points": [
+        "Randomised, double-blind, placebo-controlled dose-ranging trial in 416 people with MCI due to AD or mild AD dementia; intrathecal 60 mg or 115 mg six-monthly, or 115 mg three-monthly; 76-week placebo-controlled period then open-label extension with placebo participants switched to drug.",
+        "60 mg six-monthly at week 96: 38% slower CDR-SB decline vs placebo (1.09-point difference), up from 26% at week 76; ADAS-Cog13 54% improvement (UCL).",
+        "Confusional state in 14.8% of the 60 mg group (Fierce Biotech); higher rates at medium and high doses.",
+        "At AAIC in July 2026 Biogen reported the primary dose-response endpoint on CDR-SB at week 76 was not met (p = 0.21)."
+      ],
+      "caveats": [
+        "Company and conference data, not peer-reviewed; Biogen sponsored the trial. Figures are from the UCL press release, BrightFocus and Fierce Biotech reports and Biogen's AAIC slides.",
+        "Week-96 comparison is not a randomised comparison: placebo participants had switched to drug in the open-label extension (per UCL and Fierce Biotech). Percentages are relative slowing.",
+        "Presented 18 November 2026, before this week's cut-off, but not previously in the feed. Biogen and investigators say a phase 3 trial is needed."
+      ],
+      "links": [
+        {
+          "label": "UCL News: diranersen shows increasing clinical benefit (Nov 2026)",
+          "url": "https://www.ucl.ac.uk/news/2026/nov/alzheimers-drug-diranersen-shows-increasing-clinical-benefit",
+          "quality": "secondary"
+        },
+        {
+          "label": "BrightFocus: CTAD 2026 round-up",
+          "url": "https://www.brightfocus.org/news/ctad2026/",
+          "quality": "secondary"
+        },
+        {
+          "label": "Fierce Biotech: Biogen's tau therapy two-year update",
+          "url": "https://www.fiercebiotech.com/biotech/biogens-tau-therapy-drives-bigger-benefits-2-year-alzheimers-update",
+          "quality": "lower"
+        },
+        {
+          "label": "Biogen AAIC 2026 CELIA presentation (investor site)",
+          "url": "https://investors.biogen.com/static-files/e68b8af3-5678-4479-afa7-9f5113672e20",
+          "quality": "company"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-ewcop-70-be-caesarean-restraint",
+      "section": "practice",
+      "topics": [
+        "capacity"
+      ],
+      "kind": "news",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "source": "Court of Protection (via Solicitors Journal)",
+      "type": "Court judgment",
+      "title": "Court of Protection: incapacity rested on functional evidence, not disagreement with doctors; caesarean authorised with a graduated, time-limited restraint plan",
+      "summary": "In Newcastle Upon Tyne Hospitals NHS FT v BE [2026] EWCOP 70 (T3), Ewins J gave reasons for authorising an elective caesarean under general anaesthetic for a woman detained under section 3 MHA 1983, and set strict limits on sedation and restraint.",
+      "points": [
+        "BE, who has bipolar affective disorder, was over 38 weeks pregnant; a joint assessment found she lacked capacity to decide on delivery. She also lacked litigation capacity.",
+        "The judge held that inconsistency, optimism or disagreement with clinicians did not establish incapacity; the decisive evidence was functional: she repeatedly believed she was in labour when she was not and could not retain or weigh the relevance of her mental state to labour safety.",
+        "MHA detention does not itself authorise obstetric surgery; treatment and restraint were authorised under the MCA 2005, with section 17 leave covering travel.",
+        "Best interests: the judge compared waiting, induction and caesarean rather than deferring to clinical consensus.",
+        "Authority to operate was held not to be general authority to use force: a graduated hierarchy ending in physical or chemical restraint as a last resort, no floor restraint, no restraint for steps that could wait until anaesthesia, and deprivation of liberty analysed stage by stage."
+      ],
+      "caveats": [
+        "Details are from a Solicitors Journal case report (4 Dec 2026); the judgment itself could not be read this run. The report does not mention AGNI, so how the post-AGNI test was applied is not known.",
+        "The order was made at an urgent hearing in November; the exact hearing and hand-down dates were not given in the report."
+      ],
+      "links": [
+        {
+          "label": "Solicitors Journal — Newcastle Upon Tyne Hospitals v BE (4 Dec 2026)",
+          "url": "https://www.solicitorsjournal.com/sjarticle/newcastle-upon-tyne-hospitals-v-be-court-of-protection-authorises-caesarean-with-graduated-restraint-plan",
+          "quality": "secondary"
+        },
+        {
+          "label": "Mental Capacity Law and Policy — December 2026 Mental Capacity Report (case listings)",
+          "url": "https://www.mentalcapacitylawandpolicy.org.uk/december-2026-39-essex-chambers-mental-capacity-report-now-out/",
+          "quality": "secondary"
+        }
+      ],
+      "tracker": "dol-lps"
+    },
     {
       "id": "2026-11-21-paquid-chronic-loneliness-dementia",
       "section": "research",
@@ -4526,6 +4950,21 @@
       "url": "https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty/uk-supreme-court-2026-judgment-on-what-constitutes-a-deprivation-of-liberty"
     },
     {
+      "date": "2027-01-01",
+      "approx": true,
+      "date_label": "Jan 2027",
+      "section": "mnd",
+      "title": "MND Association begins delivering services (grants up to £4,000, MND Connect) in Scotland",
+      "url": "https://tfn.scot/news/mnd-association-presses-ahead-with-scottish-expansion"
+    },
+    {
+      "date": "2027-01-21",
+      "section": "practice",
+      "title": "NHS England Digital: Primary Care Dementia Data, December 2026 release",
+      "tracker": "dementia-diagnosis",
+      "url": "https://www.gov.uk/government/statistics/announcements/primary-care-dementia-data-december-2026"
+    },
+    {
       "date": "2027-01-31",
       "approx": true,
       "date_label": "New Year 2027",
@@ -4585,6 +5024,14 @@
       "title": "PrimeC: target date for New Drug Submission to Health Canada (March 2027)",
       "tracker": "primec",
       "url": "https://www.prnewswire.com/il/news-releases/neurosense-to-strengthen-primec-canadian-als-submission-with-new-nfl-data-302926488.html"
+    },
+    {
+      "date": "2027-04-30",
+      "approx": true,
+      "date_label": "Early Q2 2027",
+      "section": "mnd",
+      "title": "COYA 302 (low-dose IL-2 + CTLA4-Ig): ALSTARS phase 2/3 topline from 24-week double-blind period expected (n = 137, enrolment completed Oct 2026)",
+      "url": "https://www.biopharmawatch.com/news/COYA/coya-therapeutics-four-biomarker-strategy-als-mnd"
     },
     {
       "date": "2027-05-12",
