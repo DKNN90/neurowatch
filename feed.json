@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:56:24Z",
-  "next_update": "2026-12-14",
+  "generated_at": "2026-12-14T06:56:18Z",
+  "next_update": "2026-12-21",
   "about": "A personal tracker of clinical neuropsychology research and UK practice developments, with a dedicated section on motor neurone disease. Each item is a neutral summary of a published study or public document: for research, the design, findings and stated limitations; for policy, what it says, who it affects and when. Every item links to its source.",
   "coverage_note": "Seed edition covering publications up to 26 October 2026, weighted to the preceding three months. Updated every Monday.",
   "ahead_blurb": "Conferences, decision dates, deadlines and expected trial readouts across all three sections.",
@@ -98,7 +98,7 @@
       "name": "Springer Nature — neuropsychology articles (incl. J Neurol)",
       "section": "research",
       "url": "https://link.springer.com/subjects/neuropsychology",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "acn",
@@ -133,7 +133,7 @@
       "name": "The Clinical Neuropsychologist",
       "section": "research",
       "url": "https://www.tandfonline.com/toc/ntcn20/current",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "pubmed",
@@ -147,7 +147,7 @@
       "name": "Alzheimer's Research UK — news",
       "section": "research",
       "url": "https://www.alzheimersresearchuk.org/about-us/latest/news/",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "ukri",
@@ -168,7 +168,7 @@
       "name": "NICE — guidance in development",
       "section": "practice",
       "url": "https://www.nice.org.uk/guidance/inprogress",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "parliament",
@@ -217,14 +217,14 @@
       "name": "MND Association — research news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/research/latest-news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "mnda-news",
       "name": "MND Association — latest news",
       "section": "mnd",
       "url": "https://www.mndassociation.org/media/latest-news",
-      "status": "unreachable"
+      "status": "checked"
     },
     {
       "id": "mnd-smart",
@@ -238,7 +238,7 @@
       "name": "EXPERTS-ALS (UK MND Research Institute)",
       "section": "mnd",
       "url": "https://www.mndassociation.org/research/clinical-trials/treatment-trials/experts-als",
-      "status": "checked"
+      "status": "unreachable"
     },
     {
       "id": "nice-tofersen",
@@ -361,7 +361,7 @@
           "approx": true
         }
       ],
-      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 7 December 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026. Recent Court of Protection decisions continue to apply the post-AGNI approach case by case (e.g. [2026] EWCOP 70, reported 4 December).",
+      "next": "DHSC says it will publish further interim guidance with case studies, with no date given. As of 14 December 2026 the DHSC guidance page was still last updated 22 September 2026, and this feed found no published LPS consultation or revised MCA Code of Practice; NHS England's revised MCA/DoLS training materials remain due by December 2026. Recent Court of Protection decisions continue to apply the post-AGNI approach case by case (e.g. [2026] EWCOP 70, reported 4 December).",
       "bodies": [
         "UK Supreme Court",
         "DHSC",
@@ -409,7 +409,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "amyloid-mabs",
@@ -471,7 +471,7 @@
           "done": true
         }
       ],
-      "next": "No committee date or decision deadline has been set. As of 30 November 2026 the NICE pages for lecanemab (ID4043) and donanemab (ID6222) still show expected publication 'TBC', and this feed found no confirmed new reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "No committee date or decision deadline has been set. As of 30 November 2026 the NICE pages for lecanemab (ID4043) and donanemab (ID6222) still show expected publication 'TBC', and this feed found no confirmed new reports on the commercial talks since 8 November. Alzheimer's Research UK has proposed a Dementia Drugs Fund to provide interim access. No further announcement found by this feed's searches as of 14 December 2026.",
       "bodies": [
         "NICE",
         "NHS England",
@@ -510,7 +510,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "dementia-diagnosis",
@@ -570,7 +570,7 @@
           "done": true
         }
       ],
-      "next": "Projects report through UKRI's staged funding; no milestone dates published, and nothing new found as of 7 December 2026.",
+      "next": "Projects report through UKRI's staged funding; no milestone dates published, and nothing new found as of 14 December 2026.",
       "bodies": [
         "UKRI",
         "DHSC",
@@ -613,7 +613,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "abi-plan",
@@ -651,7 +651,7 @@
           "done": true
         }
       ],
-      "next": "No date announced; no publication found as of 7 December 2026.",
+      "next": "No date announced; no publication found as of 14 December 2026.",
       "bodies": [
         "DHSC"
       ],
@@ -672,7 +672,7 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "assisted-dying",
@@ -724,7 +724,7 @@
           "done": true
         }
       ],
-      "next": "Any further attempt would need a new private member's bill; no new bill or parliamentary stage for England and Wales found as of 7 December 2026. Nation.Cymru reported on 29 November 2026 a letter from Labour MPs and peers asking the Prime Minister to make time for a further Commons vote; Downing Street said any change in the law is for Parliament.",
+      "next": "Any further attempt would need a new private member's bill; no new bill or parliamentary stage for England and Wales found as of 14 December 2026. Nation.Cymru reported on 29 November 2026 a letter from Labour MPs and peers asking the Prime Minister to make time for a further Commons vote; Downing Street said any change in the law is for Parliament.",
       "bodies": [
         "House of Commons",
         "House of Lords"
@@ -751,7 +751,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "tofersen",
@@ -770,7 +770,9 @@
         "MHRA approved tofersen on 22 July 2025 via the International Recognition Procedure.",
         "NHS access is currently through Biogen's free early access programme; the MND Association reports earlier local refusals over administration capacity have largely eased.",
         "NICE is appraising it through the Highly Specialised Technologies route (ID3767).",
-        "After committee meeting 1 (22 October 2026), NICE reached a preliminary decision not to recommend tofersen and asked Biogen for further analyses reflecting the SOD1 population and for more certainty on value for money (My Name'5 Doddie Foundation, 19 November 2026)."
+        "After committee meeting 1 (22 October 2026), NICE reached a preliminary decision not to recommend tofersen and asked Biogen for further analyses reflecting the SOD1 population and for more certainty on value for money (My Name'5 Doddie Foundation, 19 November 2026).",
+        "The MND Association (18 November 2026) said Biogen must submit further information by 10 December and that a further NICE committee meeting is set for 21 January 2027; it asked clinicians to contribute to the consultation.",
+        "On 10 December 2026 United2EndMND published an open letter to NICE responding to the draft guidance, and the MND Association published a news item on the community's challenge to the initial decision."
       ],
       "timeline": [
         {
@@ -809,13 +811,23 @@
           "done": true
         },
         {
+          "date": "2026-12-10",
+          "label": "Deadline for Biogen's further information (per MND Association)",
+          "done": true
+        },
+        {
+          "date": "2027-01-21",
+          "label": "NICE committee meeting 2 (per MND Association)",
+          "done": false
+        },
+        {
           "date": "2027-03-17",
           "label": "NICE expected publication date",
           "done": false,
           "approx": true
         }
       ],
-      "next": "Biogen has been asked for further analyses. As of 30 November 2026 NICE's project page shows no draft guidance, consultation dates or second committee date, and still lists 17 March 2027 as the expected publication date. A UK news aggregator on 28 November reported the draft guidance as open to consultation; this could not be confirmed on a NICE or MND Association page. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "A second NICE committee meeting is set for 21 January 2027 (MND Association, 18 November 2026). NICE's project page still lists 17 March 2027 as the expected publication date and, as read on 14 December 2026, shows no draft-guidance consultation dates or second committee date.",
       "bodies": [
         "Biogen",
         "MHRA",
@@ -856,9 +868,19 @@
           "label": "Brit Brief: MND drug tofersen rejected for NHS use (28 Nov 2026)",
           "url": "https://britbrief.co.uk/health/public/mnd-drug-tofersen-rejected-for-nhs-use-despite-symptom-relief.html",
           "quality": "lower"
+        },
+        {
+          "label": "MND Association — NICE initial recommendation not to approve tofersen (18 Nov 2026)",
+          "url": "https://www.mndassociation.org/media/latest-news/nice-initial-recommendation-not-approve-tofersen",
+          "quality": "secondary"
+        },
+        {
+          "label": "United2EndMND — news (open letter responding to NICE draft guidance, 10 Dec 2026)",
+          "url": "https://united2endmnd.org/newsupdates/",
+          "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "ulefnersen",
@@ -870,13 +892,14 @@
       "name": "Ulefnersen (FUS-ALS)",
       "short": "Ulefnersen",
       "stage": "phase3",
-      "stage_label": "Phase 3 positive (topline) — regulatory discussions",
+      "stage_label": "Phase 3 positive — full data presented Dec 2026; regulatory discussions",
       "summary": "Intrathecal antisense oligonucleotide targeting FUS, for the rare genetic FUS form of ALS (under 1% of MND).",
       "points": [
-        "FUSION met its primary joint-rank endpoint (ALSFRS-R change, time to rescue, ventilation-free survival) at 72 weeks, p = 0.0005, n = 73.",
-        "Otsuka holds the rights and plans expedited discussions with the FDA and other regulators; an early access programme is open.",
-        "Full data are yet to be presented or peer reviewed.",
-        "Ionis's Q3 2026 results (9 November 2026) list the US regulatory submission for ulefnersen under 2027, with FUSION data to be shared with health authorities."
+        "FUSION met its primary joint-rank endpoint (time to death or permanent ventilation, time to rescue, ALSFRS-R change to day 505): difference 28.7, p = 0.0005, n = 73.",
+        "Full data presented at the International Symposium on ALS/MND (9 December 2026): composite of death, permanent ventilation, rescue or progression-related withdrawal HR 0.28 (p = 0.0022); serum NfL 50% lower than placebo (p < 0.0001).",
+        "Serious adverse events 28.6% on ulefnersen vs 53.6% on placebo; severe TEAEs 21.4% vs 39.3%.",
+        "Otsuka holds the rights and is in discussion with the FDA and other regulators on expedited pathways; an early access programme is open.",
+        "Ionis's Q3 2026 results (9 November 2026) list the US regulatory submission under 2027. Peer-reviewed publication is pending."
       ],
       "timeline": [
         {
@@ -885,8 +908,13 @@
           "done": true
         },
         {
+          "date": "2026-12-09",
+          "label": "Full 72-week FUSION data presented at the 37th International Symposium on ALS/MND",
+          "done": true
+        },
+        {
           "date": "2027",
-          "label": "Full results at a medical congress and in a peer-reviewed paper",
+          "label": "Peer-reviewed publication of FUSION",
           "done": false,
           "approx": true
         },
@@ -897,7 +925,7 @@
           "approx": true
         }
       ],
-      "next": "Ionis lists the US submission for 2027; no filing, conference presentation or publication of full FUSION data announced as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "Ionis lists the US submission for 2027; the 9 December 2026 Ionis and Otsuka releases give no filing date and say only that discussions with the FDA and other authorities on expedited pathways are under way. No peer-reviewed paper found as of 14 December 2026.",
       "bodies": [
         "Ionis",
         "Otsuka",
@@ -918,9 +946,19 @@
           "label": "Ionis Q3 2026 results via BioSpace (9 Nov 2026)",
           "url": "https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs",
           "quality": "company"
+        },
+        {
+          "label": "Ionis — full phase 3 FUSION data at the International Symposium on ALS/MND (9 Dec 2026)",
+          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als",
+          "quality": "company"
+        },
+        {
+          "label": "Otsuka — full phase 3 FUSION data (9 Dec 2026)",
+          "url": "https://otsuka-us.com/news/otsuka-presents-unprecedented-phase-3-data-ulefnersen-first-therapy-demonstrate-statistically",
+          "quality": "company"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "experts-als",
@@ -959,7 +997,7 @@
           "approx": true
         }
       ],
-      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (232 consented, 183 randomised), with no new announcement found as of 30 November 2026. CervoMed expects first neflamapimod dosing in Q1 2027. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "Salbutamol and doxycycline continue to interim analysis; the study-progress page was last updated 29 October 2026 and still shows recruitment temporarily paused (232 consented, 183 randomised), with no new announcement found as of 30 November 2026. CervoMed expects first neflamapimod dosing in Q1 2027. No further announcement found by this feed's searches as of 14 December 2026.",
       "bodies": [
         "UK MND Research Institute",
         "NIHR",
@@ -997,7 +1035,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "mnd-smart",
@@ -1045,7 +1083,7 @@
           "approx": true
         }
       ],
-      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). No new MND-SMART announcement found as of 7 December 2026.",
+      "next": "The trial team aims to add a fifth drug, not yet named, in early 2027 (MND-SMART news, 28 August 2026). No new MND-SMART announcement found as of 14 December 2026.",
       "bodies": [
         "University of Edinburgh",
         "MND Association"
@@ -1077,7 +1115,7 @@
           "quality": "secondary"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "combat-als",
@@ -1114,7 +1152,7 @@
           "approx": true
         }
       ],
-      "next": "Topline results expected by the end of 2026. No readout found as of 7 December 2026: the latest MediciNova release found was a 1 December notice of participation in an investor conference; the 12 October 2026 shareholder update said MN-166 ALS topline results were nearing.",
+      "next": "Topline results expected by the end of 2026. No readout found as of 14 December 2026: the latest MediciNova release found was a 1 December notice of participation in an investor conference; the 12 October 2026 shareholder update said MN-166 ALS topline results were nearing.",
       "bodies": [
         "MediciNova"
       ],
@@ -1145,7 +1183,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "ap-101",
@@ -1177,7 +1215,7 @@
           "approx": true
         }
       ],
-      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. AL-S Pharma's news page shows nothing after 26 October 2026 as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "Phase 3 (AP101-03) start planned for 2027; no countries or sites named. AL-S Pharma's news page shows nothing after 26 October 2026 as of 30 November 2026. No further announcement found by this feed's searches as of 14 December 2026.",
       "bodies": [
         "AL-S Pharma"
       ],
@@ -1193,7 +1231,7 @@
           "quality": "lower"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "primec",
@@ -1249,7 +1287,7 @@
           "approx": true
         }
       ],
-      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given (as of 30 November 2026). No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "Health Canada submission targeted for March 2027; PARAGON design and start date not given (as of 30 November 2026). No further announcement found by this feed's searches as of 14 December 2026.",
       "bodies": [
         "NeuroSense"
       ],
@@ -1280,7 +1318,7 @@
           "quality": "company"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "trcn-1023",
@@ -1387,7 +1425,7 @@
           "approx": true
         }
       ],
-      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 30 November 2026. No further announcement found by this feed's searches as of 7 December 2026.",
+      "next": "Recruitment completion expected Q1 2027; topline results Q1 2028. No new PREVAiLS announcement found as of 30 November 2026. No further announcement found by this feed's searches as of 14 December 2026.",
       "bodies": [
         "Prilenia",
         "Ferrer"
@@ -1404,10 +1442,227 @@
           "quality": "official"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-09-ulefnersen-fusion-full-data",
+      "section": "mnd",
+      "topics": [
+        "trials"
+      ],
+      "kind": "trial",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "source": "Ionis / Otsuka — 37th International Symposium on ALS/MND",
+      "type": "Conference data (phase 3)",
+      "tracker": "ulefnersen",
+      "title": "Ulefnersen FUSION full data in FUS-ALS: joint-rank primary endpoint met (p = 0.0005); composite of death, permanent ventilation, rescue or progression-related withdrawal HR 0.28",
+      "summary": "Ionis and Otsuka presented the full 72-week blinded results of the phase 1–3 FUSION trial of intrathecal ulefnersen in FUS-ALS at the International Symposium on ALS/MND in Amsterdam, adding effect sizes for the composite outcome, serum NfL and safety to the September topline announcement.",
+      "points": [
+        "Randomised, double-blind, placebo-controlled 72-week period (Part 1) followed by open-label extension; primary analysis population n = 73 (cohorts A and B).",
+        "Primary endpoint (joint rank of time to death or permanent ventilation, time to rescue and ALSFRS-R change to day 505): least-squares mean difference 28.7, p = 0.0005.",
+        "Composite of earliest death, permanent ventilation, rescue or withdrawal due to progression through day 505: HR 0.28 (72% risk reduction), p = 0.0022. Serum NfL 50% lower than placebo by day 505 (p < 0.0001).",
+        "Severe treatment-emergent adverse events 21.4% vs 39.3% on placebo; serious adverse events 28.6% vs 53.6%; most adverse events mild or moderate.",
+        "Otsuka says it is in discussion with the FDA and other authorities on expedited pathways; no submission date was given in the 9 December releases."
+      ],
+      "caveats": [
+        "Company and conference data, not yet peer reviewed; figures are from the Ionis and Otsuka press releases and NeurologyLive's report.",
+        "Per-arm numbers, confidence intervals, a separate ALSFRS-R difference and survival-only results were not reported on the pages read.",
+        "FUS-ALS is a rare genetic form of ALS; no cognitive or behavioural outcomes were reported."
+      ],
+      "links": [
+        {
+          "label": "Ionis — phase 3 ulefnersen data in FUS-ALS presented at the International Symposium on ALS/MND (9 Dec 2026)",
+          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als",
+          "quality": "company"
+        },
+        {
+          "label": "Otsuka — phase 3 ulefnersen data at the International Symposium on ALS/MND (9 Dec 2026)",
+          "url": "https://otsuka-us.com/news/otsuka-presents-unprecedented-phase-3-data-ulefnersen-first-therapy-demonstrate-statistically",
+          "quality": "company"
+        },
+        {
+          "label": "NeurologyLive — ulefnersen phase 3 FUSION results (9 Dec 2026)",
+          "url": "https://www.neurologylive.com/view/ulefnersen-hits-function-survival-end-points-phase-3-fus-als-trial",
+          "quality": "lower"
+        },
+        {
+          "label": "MND Association — ulefnersen data presented at the Symposium (9 Dec 2026)",
+          "url": "https://www.mndassociation.org/media/latest-news/ulefnersen-potential-treatment-fus-mnd-hopeful-new-data-presented",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-footballers-mnd-death-certificates",
+      "section": "mnd",
+      "topics": [
+        "science"
+      ],
+      "kind": "news",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "source": "MND Association — 37th International Symposium on ALS/MND",
+      "type": "Conference presentation",
+      "title": "Former UK professional footballers more than twice as likely as the general male population to die with MND, in a study of over 26,000 players",
+      "summary": "Dr Elisabetta Pupillo presented a study of death records for more than 26,000 former UK professional footballers at the International Symposium on ALS/MND; MND was recorded on almost 12 per 1,000 death certificates among deceased former players.",
+      "points": [
+        "Former players were more than twice as likely as men in the general population to die with MND.",
+        "Among deceased former players, MND appeared on almost 12 in 1,000 death certificates; the excess was most marked in midfielders and forwards.",
+        "The project (King's College London, Prof Ammar Al-Chalabi, with Dr Pupillo) set out to replicate an earlier Italian finding using UK and Italian data on playing careers, positions, and birth and death certificates.",
+        "Funded by the MND Association, My Name'5 Doddie Foundation and the Darby Rimmer MND Foundation. The researchers said the study does not show that football causes MND, and the MND Association's Chief Scientist said exercise remains beneficial."
+      ],
+      "caveats": [
+        "Conference presentation reported by the MND Association; no peer-reviewed paper, hazard ratios or confidence intervals were available.",
+        "Based on MND recorded on death certificates; the design details beyond this were not stated on the pages read."
+      ],
+      "links": [
+        {
+          "label": "MND Association — research suggests higher MND rate in professional footballers (10 Dec 2026)",
+          "url": "https://www.mndassociation.org/media/latest-news/research-reiterates-link-between-football-and-mnd",
+          "quality": "secondary"
+        },
+        {
+          "label": "My Name'5 Doddie Foundation — Football and MND project page",
+          "url": "https://www.myname5doddie.co.uk/for-researchers/research-projects/football-and-mnd/",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-np001-slow-progressor-post-hoc",
+      "section": "mnd",
+      "topics": [
+        "trials"
+      ],
+      "kind": "trial",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "source": "Neuvivo — 37th International Symposium on ALS/MND",
+      "type": "Post hoc analysis of two phase 2 trials (company)",
+      "title": "NP001 (intravenous sodium chlorite): post hoc pooled phase 2 analysis in slowly progressing ALS used to design a planned phase 3",
+      "summary": "Neuvivo presented a post hoc analysis of pooled data from two phase 2 trials of NP001, identifying a slowly progressing subgroup on riluzole (ALSFRS-R loss ≤0.5 points a month) in which decline was slower than on placebo; a prospective phase 3 in this subgroup is planned.",
+      "points": [
+        "Pooled data from NP001-10-002 (n = 136) and NP001-10-003 (n = 138); size of the slowly progressing subgroup not given.",
+        "In that subgroup, over six months of treatment: 62% slower decline in predicted vital capacity and 55% slower ALSFRS-R decline than placebo.",
+        "Long-term follow-up: median survival about 25 months longer (HR 0.45, 95% CI 0.23–0.91). No effect was seen in faster-progressing participants.",
+        "The planned phase 3 will test NP001 with riluzole in slowly progressing ALS; no start date, size or design details were given."
+      ],
+      "caveats": [
+        "Company press release; post hoc subgroup analysis. The company describes the results as nominally significant and hypothesis-generating, needing prospective confirmation."
+      ],
+      "links": [
+        {
+          "label": "Neuvivo — phase 2 analysis guiding planned phase 3 of NP001 (10 Dec 2026)",
+          "url": "https://www.prweb.com/releases/neuvivo-presents-phase-2-analysis-guiding-planned-phase-3-trial-of-np001-in-slow-progressing-als-302963123.html",
+          "quality": "company"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-presymptomatic-als-proteomics-preprint",
+      "section": "mnd",
+      "topics": [
+        "science"
+      ],
+      "kind": "study",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "source": "medRxiv (preprint)",
+      "type": "Longitudinal proteomic cohort study (preprint)",
+      "title": "Presymptomatic ALS: CSF and plasma proteomics describe a compensatory phase starting at least 10 years before phenoconversion",
+      "summary": "A preprint from the University of Miami presymptomatic cohort and Novartis reports SomaScan proteomics in carriers of ALS-associated variants who later developed ALS, describing protein changes years before symptom onset.",
+      "design": "Longitudinal SomaScan proteomics of 517 CSF and 1,649 plasma samples from 38 phenoconverters, 70 people with ALS, 137 presymptomatic pathogenic variant carriers and 163 controls (Freyre, … Benatar).",
+      "points": [
+        "46 CSF and 103 plasma proteins changed before phenoconversion.",
+        "The authors describe a compensatory stage beginning at least 10 years before phenoconversion, involving synaptic and network remodelling, immune and inflammatory signalling, proteostasis, and metabolic, endocrine and extracellular-matrix changes.",
+        "When compensation fails, they describe neuroaxonal loss followed by microglial activation in the CNS and skeletal muscle injury peripherally.",
+        "Small protein panels were evaluated for predicting phenoconversion; performance figures were not given in the abstract."
+      ],
+      "caveats": [
+        "Preprint, not peer reviewed; only the abstract was read, so stated limitations are not available.",
+        "Genetically at-risk cohort with 38 phenoconverters; no cognitive data reported in the abstract. Authors include Novartis employees."
+      ],
+      "links": [
+        {
+          "label": "Freyre, … Benatar. Uncovering the biology of pre-symptomatic ALS: from compensation to collapse. medRxiv, posted 9 Dec 2026",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369462v1",
+          "quality": "preprint"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-incidental-vigorous-activity-dementia-uk-biobank",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "study",
+      "date": "2026-12-08",
+      "added": "2026-12-14",
+      "source": "British Journal of Sports Medicine",
+      "type": "Prospective cohort study (UK Biobank, accelerometry)",
+      "title": "UK Biobank: about 2 minutes a day of 1–2-minute bursts of incidental vigorous activity associated with 28% lower dementia risk in adults who did no structured exercise",
+      "summary": "In 103,684 UK Biobank participants who reported no structured exercise, short bouts of vigorous activity during daily life, measured by wrist accelerometer over seven days, were associated with lower incidence of dementia over about seven years.",
+      "design": "Observational cohort: 103,684 middle-aged UK Biobank participants (mean age 63, 57% women) with seven-day wrist accelerometry (2013–2015); dementia followed for a mean of 7 years (280 cases); brain MRI subset of 5,594.",
+      "points": [
+        "About 2 minutes a day of incidental vigorous activity in 1–2-minute bouts was associated with about 28% lower dementia risk.",
+        "About 4.5 minutes a day was associated with about 50% lower risk.",
+        "In the MRI subset, more such activity was associated with larger total brain volume; white-matter associations were not statistically significant."
+      ],
+      "caveats": [
+        "Figures are from the BMJ Group press release; hazard ratios and confidence intervals were not given on the pages read.",
+        "Observational; reverse causation from preclinical dementia possible; one week of accelerometry may not reflect long-term habits; 280 dementia cases. The authors say this should not replace structured exercise."
+      ],
+      "links": [
+        {
+          "label": "British Journal of Sports Medicine, DOI 10.1136/bjsports-2026-111776 (online 8 Dec 2026)",
+          "url": "https://doi.org/10.1136/bjsports-2026-111776",
+          "quality": "peer"
+        },
+        {
+          "label": "BMJ Group press release (8 Dec 2026)",
+          "url": "https://bmjgroup.com/1-2-min-bursts-of-incidental-vigorous-physical-activity-may-substantially-lower-dementia-risk/",
+          "quality": "secondary"
+        },
+        {
+          "label": "EurekAlert! release (8 Dec 2026)",
+          "url": "https://www.eurekalert.org/news-releases/1154642",
+          "quality": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-aruk-dementia-leading-cause-death-2025",
+      "section": "research",
+      "topics": [
+        "dementia"
+      ],
+      "kind": "news",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "source": "Alzheimer's Research UK",
+      "type": "Charity analysis of 2025 death statistics",
+      "title": "Dementia and Alzheimer's disease were the UK's leading cause of death in 2025, with 81,096 deaths, according to Alzheimer's Research UK",
+      "summary": "Alzheimer's Research UK reported that dementia and Alzheimer's disease accounted for one in eight UK deaths in 2025, 4,200 more than in 2024, remaining ahead of coronary heart disease.",
+      "points": [
+        "81,096 deaths from dementia and Alzheimer's disease in 2025 (51,582 women, 29,514 men).",
+        "4,200 more deaths than in 2024; the gap to coronary heart disease, the second leading cause, was 20,483 deaths.",
+        "The charity gives an estimated UK economic impact of £44.5 billion, which it expects to more than double by 2040."
+      ],
+      "caveats": [
+        "Figures as reported by Alzheimer's Research UK; the underlying national statistics releases were not read this run."
+      ],
+      "links": [
+        {
+          "label": "Alzheimer's Research UK — dementia remains the UK's biggest killer (10 Dec 2026)",
+          "url": "https://www.alzheimersresearchuk.org/news/dementia-is-still-uk-biggest-killer/",
+          "quality": "secondary"
+        }
+      ]
+    },
     {
       "id": "2026-11-24-als-memory-impairment-ecas-brain-comms",
       "section": "mnd",
@@ -4963,6 +5218,13 @@
       "title": "NHS England Digital: Primary Care Dementia Data, December 2026 release",
       "tracker": "dementia-diagnosis",
       "url": "https://www.gov.uk/government/statistics/announcements/primary-care-dementia-data-december-2026"
+    },
+    {
+      "date": "2027-01-21",
+      "section": "mnd",
+      "title": "NICE committee meeting 2: tofersen (ID3767)",
+      "tracker": "tofersen",
+      "url": "https://www.mndassociation.org/media/latest-news/nice-initial-recommendation-not-approve-tofersen"
     },
     {
       "date": "2027-01-31",
